@@ -1,3 +1,7 @@
+<p align="right">
+  <b>🇷🇺 Русский</b> &bull; <a href="README_EN.md"><b>🇺🇸 English</b></a>
+</p>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Vektor010/cs2-autoexec/main/assets/cs2_neon_banner.png" alt="CS2 Competitive Autoexec 2026" width="100%"/>
 </p>
@@ -18,7 +22,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Game-Counter--Strike%202-EA580C?style=flat&logo=counter-strike&logoColor=white" alt="CS2"/>
-  <img src="https://img.shields.io/badge/Release-v1.2.0-16A34A?style=flat&logo=git&logoColor=white" alt="Release"/>
+  <img src="https://img.shields.io/badge/Release-v1.2.1-16A34A?style=flat&logo=git&logoColor=white" alt="Release"/>
   <img src="https://img.shields.io/badge/Engine-Source%202%20Sub--Tick-0284C7?style=flat" alt="Source 2"/>
   <img src="https://img.shields.io/badge/Latency-Zero%20Input%20Lag-EC4899?style=flat" alt="Zero Lag"/>
   <img src="https://img.shields.io/badge/Audio-Crisp%20EQ%20Footsteps-10B981?style=flat" alt="Crisp EQ"/>
@@ -240,3 +244,9 @@ cs2-autoexec/
 <sub>Разработано для соревновательного сообщества Counter-Strike 2 · NexCore PC · 2026</sub>
 
 </div>
+
+---
+
+## 🏷️ Теги для поиска
+
+`cs2-autoexec` `cs2-config` `counter-strike-2` `subtick-config` `jumpthrow-bind` `esports-cs2` `faceit-config` `premier-cs2` `donk-settings` `zero-input-lag` `nexcorepc` `vektor010`

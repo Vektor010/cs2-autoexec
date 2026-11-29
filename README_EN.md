@@ -22,7 +22,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Game-Counter--Strike%202-EA580C?style=flat&logo=counter-strike&logoColor=white" alt="CS2"/>
-  <img src="https://img.shields.io/badge/Release-v1.2.1-16A34A?style=flat&logo=git&logoColor=white" alt="Release"/>
+  <img src="https://img.shields.io/badge/Release-v1.2.2-16A34A?style=flat&logo=git&logoColor=white" alt="Release"/>
   <img src="https://img.shields.io/badge/Engine-Source%202%20Sub--Tick-0284C7?style=flat" alt="Source 2"/>
   <img src="https://img.shields.io/badge/Latency-Zero%20Input%20Lag-EC4899?style=flat" alt="Zero Lag"/>
   <img src="https://img.shields.io/badge/Audio-Crisp%20EQ%20Footsteps-10B981?style=flat" alt="Crisp EQ"/>
@@ -40,7 +40,7 @@ Tuned for **Premier** and **Faceit** competition based on pro-scene setups (**do
 * 🎧 **Crisp EQ Footsteps Audio:** **Crisp EQ** profile highlights enemy footsteps and pin pulls over explosion bass, with 75% stereo isolation, muted lobby music, calibrated 10s bomb warning (`0.0144`), and a 21-step console volume mixer on `=` / `-`.
 * 🎯 **Tournament Crosshair & Scope Fixes:** High-contrast red `Static Cross 2/2/0` with center dot, no outline, `cl_crosshair_friendly_warning 0`, restored **AUG / SG 553** zoom dot (`cl_ironsight_dot_scale 1`), crisp AWP scope lines, and live 1-px crosshair sizing on arrow keys.
 * ⌨️ **Smart Competitive Binds:**
-  * 💣 **Instant C4 Drop (`J`)** & **Thumb Jumpthrow (`Space + C / K`, sh1ro scheme)**
+  * 💣 **Instant C4 Drop (`X`)** & **Thumb Jumpthrow (`Space + C / K`, sh1ro scheme)** (`CapsLock` = Healthshot)
   * 🔄 **Anatomical `Shift / Ctrl` Inversion** (Crouch on long `Left Shift`)
   * 🔇 **Quick Mute (`End`)**, **Clutch Mode (`F5`)**, **Console Clear (`Home`)**, **Ignore Radio (`Delete`)**
   * 📸 **Clean HUD Toggle (`F8`)**, **SDR Network Telemetry (`F9`)**, **Instant Buy Refund (`Backspace`)**

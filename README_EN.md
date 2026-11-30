@@ -1,130 +1,146 @@
 <p align="right">
-  <a href="README.md"><b>🇷🇺 Русский</b></a> &bull; <b>🇺🇸 English</b>
+  <a href="README.md"><b>🇷🇺 Русский</b></a> &nbsp;&bull;&nbsp; <b>🇺🇸 English</b>
 </p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Vektor010/cs2-autoexec/main/assets/cs2_banner.gif" alt="CS2 Competitive Autoexec 2026 Animated Banner" width="100%"/>
-</p>
-
-<h1 align="center">⚡ CS2 Competitive Autoexec 2026</h1>
-
-<p align="center">
-  <b>Tournament-grade modular competitive configuration pack for Counter-Strike 2.</b><br/>
-  <i>The Ultimate Competitive CS2 Autoexec · Esports Settings (donk, ZywOo, sh1ro, m0NESY) · Sub-Tick Precision · Zero Input Lag · Smart Keybinds Hub · Premier & Faceit Ready.</i>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Vektor010/cs2-autoexec/releases/latest"><img src="https://raw.githubusercontent.com/Vektor010/cs2-autoexec/main/assets/btn_download.svg" alt="Download autoexec.zip" height="38"/></a>&nbsp;&nbsp;
-  <a href="https://github.com/Vektor010/cs2-autoexec/stargazers"><img src="https://raw.githubusercontent.com/Vektor010/cs2-autoexec/main/assets/btn_star.svg" alt="Star on GitHub" height="38"/></a>&nbsp;&nbsp;
-  <a href="https://t.me/nexcorepc" target="_blank"><img src="https://raw.githubusercontent.com/Vektor010/cs2-autoexec/main/assets/btn_telegram.svg" alt="Telegram: NexCore" height="38"/></a>&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@Skylake159" target="_blank"><img src="https://raw.githubusercontent.com/Vektor010/cs2-autoexec/main/assets/btn_youtube.svg" alt="YouTube: Skylake" height="38"/></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Game-Counter--Strike%202-EA580C?style=flat&logo=counter-strike&logoColor=white" alt="CS2"/>
-  <img src="https://img.shields.io/github/v/release/Vektor010/cs2-autoexec?color=16A34A&label=Release&logo=github&style=flat" alt="Release"/>
-  <img src="https://img.shields.io/badge/Engine-Source%202%20Sub--Tick-0284C7?style=flat" alt="Source 2"/>
-  <img src="https://img.shields.io/badge/Latency-Zero%20Input%20Lag-EC4899?style=flat" alt="Zero Lag"/>
-  <img src="https://img.shields.io/badge/Audio-Crisp%20EQ%20Footsteps-10B981?style=flat" alt="Crisp EQ"/>
-  <img src="https://img.shields.io/badge/Display-540Hz%20%7C%20360Hz-9333EA?style=flat" alt="Display"/>
-  <img src="https://img.shields.io/badge/License-MIT-64748B?style=flat" alt="License"/>
-</p>
-
-<p align="center">
-  <a href="#-quick-install-30-seconds">🚀 Quick Start</a> &bull;
-  <a href="#-smart-competitive-binds">⌨️ Smart Binds</a> &bull;
-  <a href="#-modular-config-structure">🗂️ Structure</a> &bull;
-  <a href="https://t.me/nexcorepc">💬 Telegram Community</a>
-</p>
-
----
-
-## 🌟 Esports Highlights
-
-Tuned for **Premier** and **Faceit** competition based on pro-scene setups (**donk**, **ZywOo**, **sh1ro**, **m0NESY**):
-
-* 🚀 **Max FPS & Zero Input Lag:** `engine_no_focus_sleep 0`, `cl_net_buffer_ticks 0`, `battery_saver false`, and `rate 1000000` for consistent frame pacing and snappy mouse feel.
-* 🎧 **Crisp EQ Footsteps Audio:** **Crisp EQ** profile highlights enemy footsteps and pin pulls over explosion bass, with `snd_surround_speakers 0`, `snd_steamaudio_enable_perspective_correction false`, muted lobby/menu music, calibrated 10s bomb warning (`0.0144`), silent 21-step volume mixer (`=` / `-` and `Numpad +` / `-`), and `End` mute/restore of the last chosen level.
-* 🎯 **Tournament Crosshair & Scope Fixes:** High-contrast red `Static Cross 2/2/0` with center dot (`cl_crosshairsize 2`, `cl_crosshairthickness 2`, `cl_crosshairgap 0`), no outline, `cl_crosshair_friendly_warning 0`, restored **AUG / SG 553** zoom dot (`cl_ironsight_dot_scale 1`), crisp AWP scope lines, and live `1-px` crosshair sizing on arrow keys.
-* ⌨️ **Smart Competitive Binds:**
-  * 💣 **Instant C4 Drop (`C`):** Drop C4 smoothly without pulling it out.
-  * 🤸 **Jumpthrow (`Space + K`, sh1ro scheme):** Reliable thumb jumpthrow without key conflicts.
-  * 💉 **Healthshot (`X`):** Quick switch to `slot12`.
-  * 🔄 **Anatomical `Shift / Ctrl` Inversion:** Crouch on long `Left Shift`, walk on `Left Ctrl`.
-  * 🔇 **Quick Mute (`End`)**, **Clutch Mode (`F5`)**, **Console Clear (`Home`)**, **Ignore Radio (`Delete`)**
-  * 📸 **Clean HUD Toggle (`F8`)**, **SDR Network Telemetry (`F9`)**, **Instant Buy Refund (`Backspace`)**
-* 🗺️ **Radar & Minimal HUD:** Dynamic radar zoom (`MOUSE4`, `0.35 ↔ 0.70`) and compact 5-player HP cards.
-* 💬 **Friendly-Savage Coach Chat (`F10`):** 30 aligned polite bot/Aim Botz coaching lines safe for VAC Trust Factor.
-
----
-
-## 🚀 Quick Install (30 Seconds)
-
-1. Download [**`autoexec.zip`**](https://github.com/Vektor010/cs2-autoexec/releases/latest) and extract its contents to:
-   ```text
-   <SteamLibrary>\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg\
-   ```
-2. Set Steam Launch Options:
-   ```text
-   -novid -nojoy +exec autoexec
-   ```
-3. Verify in the CS2 console (`~`):
-   ```text
-   ae
-   ```
-
----
-
-## ⌨️ Smart Competitive Binds
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Vektor010/cs2-autoexec/main/assets/cs2_smart_binds.png" alt="CS2 Smart Keybinds Tactical Setup" width="100%"/>
-</p>
-
-| Key | Command / Alias | Action |
-| :--- | :--- | :--- |
-| **`Left Shift`** | `+duck` | Crouch (ergonomic inversion) |
-| **`Left Ctrl`** | `+sprint` | Slow Walk |
-| **`Space`** | `+jump` | Jump (`MWHEELUP` / `MWHEELDOWN` switch weapons) |
-| **`C`** | `+bomb-drop` | Instant C4 drop |
-| **`X`** | `slot12` | Quick Healthshot |
-| **`K`** | `-attack` | Jumpthrow release (`Space + K` sh1ro scheme) |
-| **`↑` / `↓`** | `incrementvar cl_crosshairsize` | Adjust crosshair length (`1 px` step) |
-| **`←` / `→`** | `incrementvar cl_crosshairgap` | Adjust crosshair gap (`1 px` step) |
-| **`MOUSE4` / `MOUSE5`** | `cl_radar_scale` / `voiceToggle` | Dynamic radar zoom / toggle team voice |
-| **`=` / `-`** | `volumeUp` / `volumeDown` | Silent 5% quadratic volume mixer (also `Numpad +/-`) |
-| **`End` / `Home`** | `mute_toggle` / `clear` | Mute with level restore / clear console |
-| **`J` / `U`** | `buy vest` / `buy vesthelm` | Fast armor buy (`;` `L` `'` `I` `O` rifles, `P` `,` `/` `.` pistols/SMG) |
-| **`Backspace`** | `refundAll` | Refund round purchases during freeze time |
-| **`F5` / `F8` / `F9` / `F10`** | `clutch` / `cl_drawhud` / `net` / `tt` | Clutch mode / clean screenshot HUD / SDR stats / coach chat |
-
----
-
-## 🗂️ Modular Config Structure
-
-```text
-cs2-autoexec/
-├── autoexec.cfg                 # Main loader (startup clear + printMsg, zero splitscreen bloat)
-├── knifeMenu.cfg                # Interactive custom knife selector
-├── autoexec/                    # Modular config files (aliases, audio, buybinds, crosshair, game, hud, keybinds, mouse_sensitivity, network, printMsg, trash_talk, video, viewmodel)
-└── gamemodes/                   # Local practice configs (1v1, bhop, competitive, demo_viewer, kz, practice, vanilla_kz)
-```
-
----
 
 <div align="center">
 
-### 📣 Telegram Community — **NexCore PC**
+<img src="assets/cs2_banner.gif" alt="CS2 Competitive Autoexec 2026 — Animated Banner" width="100%"/>
 
-[![Telegram](https://raw.githubusercontent.com/Vektor010/cs2-autoexec/main/assets/btn_telegram.svg)](https://t.me/nexcorepc)&nbsp;&nbsp;&nbsp;&nbsp;
-[![YouTube](https://raw.githubusercontent.com/Vektor010/cs2-autoexec/main/assets/btn_youtube.svg)](https://www.youtube.com/@Skylake159)
+<br/><br/>
 
-Patch updates, Windows latency tweaks, drivers & CS2 benchmarks: **[https://t.me/nexcorepc](https://t.me/nexcorepc)**
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=820&lines=CS2+COMPETITIVE+AUTOEXEC+v1.3.0;ZERO+INPUT+LAG+%C2%B7+SUB-TICK+PRECISION;650%2B+FPS+%C2%B7+CRISP+EQ+%C2%B7+SMART+KEYBINDS;PREMIER+%26+FACEIT+TOURNAMENT+CONFIG" alt="Typing SVG"/>
+
+# ⚡ CS2 Competitive Autoexec 2026
+
+**Modular tournament-grade Counter-Strike 2 configuration pack — extract, launch, play.**<br/>
+<i>Built for Premier and Faceit inspired by pro setups (<b>donk, ZywOo, sh1ro, m0NESY</b>): minimal input lag, crisp footstep audio, static crosshair 2/2/0, and conflict-free scancode keybinds.</i>
+
+<br/>
+
+<a href="https://github.com/Vektor010/cs2-autoexec/releases/latest"><img src="assets/btn_download.svg" alt="Download autoexec.zip" height="40"/></a>&nbsp;&nbsp;
+<a href="https://github.com/Vektor010/cs2-autoexec/stargazers"><img src="assets/btn_star.svg" alt="Star on GitHub" height="40"/></a>&nbsp;&nbsp;
+<a href="https://t.me/nexcorepc" target="_blank"><img src="assets/btn_telegram.svg" alt="Telegram: NexCore" height="40"/></a>&nbsp;&nbsp;
+<a href="https://www.youtube.com/@Skylake159" target="_blank"><img src="assets/btn_youtube.svg" alt="YouTube: Skylake" height="40"/></a>
+
+<br/><br/>
+
+[![Release](https://img.shields.io/badge/Release-v1.3.0-16A34A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
+[![Game](https://img.shields.io/badge/CS2-Source_2_Sub--Tick-EA580C?style=for-the-badge&logo=counter-strike&logoColor=white)](#)
+[![Latency](https://img.shields.io/badge/Input_Lag-Zero_Buffer-0284C7?style=for-the-badge)](#)
+[![Audio](https://img.shields.io/badge/Audio-Crisp_EQ-10B981?style=for-the-badge)](#)
+[![Competitive](https://img.shields.io/badge/Mode-Premier_%7C_Faceit-9333EA?style=for-the-badge)](#)
+[![License](https://img.shields.io/badge/License-MIT-475569?style=for-the-badge)](#)
+
+<br/>
+
+[🚀 Quick Install](#-quick-install-30-seconds) &nbsp;&bull;&nbsp;
+[🧠 Architecture](#-modular-architecture) &nbsp;&bull;&nbsp;
+[🎯 Crosshair](#-1-crosshair--optics) &nbsp;&bull;&nbsp;
+[⌨️ Keybinds](#-2-smart-competitive-binds) &nbsp;&bull;&nbsp;
+[💬 Telegram NexCore PC](https://t.me/nexcorepc)
 
 </div>
 
 ---
 
+> [!TIP]
+> **First time using an autoexec in CS2?** Every bind uses hardware `scancode` mapping so layout switching (`EN` / `RU` / `EU`) never breaks controls, and all 13 modules are cleanly commented inside `autoexec/`.
+
+---
+
+## 🌟 Esports Highlights
+
+* 🚀 **Zero Input Buffer:** `engine_no_focus_sleep 0`, `engine_low_latency_sleep_after_client_tick true`, `cl_net_buffer_ticks 0`, `battery_saver false`, `joystick 0`, `rate "1000000"`.
+* 🧹 **Clean 2026 CS2 Syntax:** Removed dead CS:GO leftovers (`cl_usenewbob`, `snd_mixahead`, legacy crosshair variables, `<unbound>` string binds) and unnecessary `host_writeconfig` cloud-save spam; startup console clears cleanly via `clear`.
+* 🎧 **Crisp EQ Footstep Audio:** `snd_headphone_eq 1` (Crisp), `snd_surround_speakers 0`, `snd_steamaudio_enable_perspective_correction false`, muted menu/map background (`0%`), calibrated 10s bomb warning (`0.0144`), silent 21-step volume mixer (<kbd>=</kbd> / <kbd>-</kbd> and <kbd>Numpad +</kbd> / <kbd>-</kbd>), plus <kbd>End</kbd> mute/restore of your last active volume.
+* 🎯 **Tournament Crosshair + Live Arrow Tuning:** Static red `2/2/0` with center dot, no outline, `cl_crosshair_friendly_warning 0`, restored **AUG / SG 553** zoom dot, sharp AWP scope lines, and instant `1 px` length/gap tuning on <kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd>.
+* ⌨️ **Conflict-Free Competitive Binds:** <kbd>Left Shift</kbd> crouch, <kbd>Left Ctrl</kbd> walk, <kbd>C</kbd> instant bomb drop, <kbd>X</kbd> healthshot, <kbd>Space</kbd> + <kbd>K</kbd> sh1ro jumpthrow, <kbd>Backspace</kbd> round refund.
+* 💬 **Friendly-Savage Coach Chat (<kbd>F10</kbd>):** 30 aligned sarcastic *Aim Botz* / Silver coaching lines safe for VAC Trust Factor.
+
+---
+
+## 🚀 Quick Install (30 Seconds)
+
+1. Download **`autoexec.zip`** from [**Releases (Latest v1.3.0)**](https://github.com/Vektor010/cs2-autoexec/releases/latest).
+2. Extract its contents directly into your CS2 `cfg\` folder:
+   ```text
+   <SteamLibrary>\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg\
+   ```
+3. Add Steam Launch Options:
+   ```text
+   -novid -nojoy +exec autoexec
+   ```
+4. Launch CS2, open console (<kbd>~</kbd>), and type `ae` to verify the loaded layout panel.
+
+---
+
+## 🧠 Modular Architecture
+
+```mermaid
+flowchart LR
+    A["autoexec.cfg<br/>(Entry + unbindall)"] --> B["Engine & Net<br/>video · network · game"]
+    A --> C["Audio & Chat<br/>audio · trash_talk"]
+    A --> D["Aim & HUD<br/>crosshair · hud · viewmodel · mouse"]
+    A --> E["Controls & Buy<br/>aliases · keybinds · buybinds"]
+    B & C & D & E --> F["clear + printMsg.cfg<br/>(Clean Console Summary)"]
+    F -.->|"Console Shortcuts"| G["gamemodes/ + knifeMenu<br/>prac · warmup · kz · bhop · 1v1"]
+```
+
+---
+
+## 🎯 1. Crosshair & Optics
+
+```text
+crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_crosshairthickness 2; cl_crosshairgap 0; cl_crosshair_drawoutline 0; cl_crosshair_t 0; cl_crosshair_recoil 0; cl_crosshairalpha 255; cl_crosshaircolor_r 255; cl_crosshaircolor_g 0; cl_crosshaircolor_b 0; cl_crosshair_sniper_width 1; cl_sniper_show_inaccuracy 0; cl_ironsight_usecrosshaircolor 1; cl_ironsight_dot_scale 1; cl_crosshair_friendly_warning 0
+```
+
+---
+
+## ⌨️ 2. Smart Competitive Binds
+
+<div align="center">
+  <img src="assets/cs2_smart_binds.png" alt="CS2 Smart Keybinds Tactical Setup" width="100%"/>
+</div>
+
+| Key | Command / Alias | Action |
+| :--- | :--- | :--- |
+| <kbd>Left Shift</kbd> / <kbd>Left Ctrl</kbd> | `+duck` / `+sprint` | Ergonomic Crouch / Slow Walk inversion |
+| <kbd>Space</kbd> | `+jump` | Competitive jump (`MWHEELUP` / `MWHEELDOWN` swap weapons) |
+| <kbd>C</kbd> / <kbd>X</kbd> | `+bomb-drop` / `slot12` | Instant C4 drop / Healthshot |
+| <kbd>Space</kbd> + <kbd>K</kbd> | `-attack` | Jumpthrow release (`sh1ro` scheme) |
+| <kbd>↑</kbd> <kbd>↓</kbd> / <kbd>←</kbd> <kbd>→</kbd> | `cl_crosshairsize` / `gap` | Live `±1 px` crosshair length & gap adjustment |
+| <kbd>Z</kbd> / <kbd>V</kbd> / <kbd>6</kbd> / <kbd>7</kbd> | `Smoke` / `HE` / `Molly` / `Decoy` | Instant grenade slots (auto-buy on `6` and `7`) |
+| <kbd>MOUSE4</kbd> / <kbd>MOUSE5</kbd> | `cl_radar_scale` / `voiceToggle` | Radar zoom (`0.35 ↔ 0.70`) / toggle team voice |
+| <kbd>=</kbd> / <kbd>-</kbd> (<kbd>Num +/-</kbd>) | `volumeUp` / `volumeDown` | Silent 5% quadratic volume mixer |
+| <kbd>End</kbd> / <kbd>Home</kbd> | `mute_toggle` / `clear` | Mute with volume restore / clear console |
+| <kbd>J</kbd> / <kbd>U</kbd> | `buyVest` / `buyVestHelm` | Quick Kevlar / Kevlar + Helmet (`;` `L` `'` `I` `O` rifles, `P` `,` `/` `.` pistols/SMG) |
+| <kbd>Backspace</kbd> / <kbd>Delete</kbd> | `refundAll` / `ignorerad` | Refund purchases / ignore radio spam |
+| <kbd>F5</kbd> / <kbd>F8</kbd> / <kbd>F9</kbd> / <kbd>F10</kbd> | `clutch` / `cl_drawhud` / `net` / `tt` | Clutch mute / clean HUD / SDR telemetry / coach chat |
+
+---
+
+## ⭐ Support the Project
+
+> [!IMPORTANT]
+> If this pack improves your CS2 consistency, leave a **Star** in the top-right corner so other players can discover verified configs easily!
+
+<div align="center">
+  <a href="https://github.com/Vektor010/cs2-autoexec/stargazers"><img src="assets/btn_star.svg" alt="Star on GitHub" height="42"/></a>
+</div>
+
+---
+
+## 🌐 Telegram Community — **NexCore PC**
+
+<div align="center">
+  <a href="https://t.me/nexcorepc" target="_blank"><img src="assets/btn_telegram.svg" alt="Telegram: NexCore" height="40"/></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@Skylake159" target="_blank"><img src="assets/btn_youtube.svg" alt="YouTube: Skylake" height="40"/></a>
+</div>
+
+Patch updates, Windows latency tweaks, drivers & CS2 benchmarks: **[https://t.me/nexcorepc](https://t.me/nexcorepc)** &bull; **[YouTube @Skylake159](https://www.youtube.com/@Skylake159)**
+
+---
+
 ## 🏷️ Search Tags
 
-`cs2-autoexec` `cs2-config` `counter-strike-2` `subtick-config` `jumpthrow-bind` `esports-cs2` `faceit-config` `premier-cs2` `donk-settings` `zero-input-lag` `nexcorepc` `vektor010`
+`cs2-autoexec` `cs2-config` `counter-strike-2` `cs2-cfg-2026` `subtick-config` `jumpthrow-bind` `esports-cs2` `faceit-config` `premier-cs2` `donk-settings` `sh1ro-settings` `zero-input-lag` `crisp-eq` `aim-botz` `nexcorepc` `vektor010`

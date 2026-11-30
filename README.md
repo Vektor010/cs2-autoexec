@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Vektor010/cs2-autoexec/main/assets/cs2_neon_banner.png" alt="CS2 Competitive Autoexec 2026" width="100%"/>
+  <img src="https://raw.githubusercontent.com/Vektor010/cs2-autoexec/main/assets/cs2_banner.gif" alt="CS2 Competitive Autoexec 2026 Animated Banner" width="100%"/>
 </p>
 
 <h1 align="center">⚡ CS2 Competitive Autoexec 2026</h1>
@@ -22,12 +22,20 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Game-Counter--Strike%202-EA580C?style=flat&logo=counter-strike&logoColor=white" alt="CS2"/>
-  <img src="https://img.shields.io/badge/Release-v1.2.2-16A34A?style=flat&logo=git&logoColor=white" alt="Release"/>
+  <img src="https://img.shields.io/github/v/release/Vektor010/cs2-autoexec?color=16A34A&label=Release&logo=github&style=flat" alt="Release"/>
   <img src="https://img.shields.io/badge/Engine-Source%202%20Sub--Tick-0284C7?style=flat" alt="Source 2"/>
   <img src="https://img.shields.io/badge/Latency-Zero%20Input%20Lag-EC4899?style=flat" alt="Zero Lag"/>
   <img src="https://img.shields.io/badge/Audio-Crisp%20EQ%20Footsteps-10B981?style=flat" alt="Crisp EQ"/>
   <img src="https://img.shields.io/badge/Display-540Hz%20%7C%20360Hz-9333EA?style=flat" alt="Display"/>
   <img src="https://img.shields.io/badge/License-MIT-64748B?style=flat" alt="License"/>
+</p>
+
+<p align="center">
+  <a href="#-быстрая-установка-за-30-секунд-quick-install">🚀 Быстрый старт</a> &bull;
+  <a href="#-1-киберспортивный-прицел-и-калибровка-оптики-crosshair--optics">🎯 Прицел и оптика</a> &bull;
+  <a href="#-2-перемещение-и-стрельба-combat--movement">⌨️ Бинды</a> &bull;
+  <a href="#-6-модульная-структура-конфигурации-cfg">🗂️ Структура</a> &bull;
+  <a href="https://t.me/nexcorepc">💬 Telegram-канал</a>
 </p>
 
 ---
@@ -37,19 +45,20 @@
 Конфигурация оптимизирована под соревновательные режимы **Premier** и **Faceit** на основе актуальных сетапов игроков мировой про-сцены (**donk**, **ZywOo**, **sh1ro**, **m0NESY**):
 
 * 🚀 **Максимум FPS & Zero Lag:** `engine_no_focus_sleep 0`, `cl_net_buffer_ticks 0`, `battery_saver false` и `rate 1000000` — задержка ввода сведена к минимуму, стабильный фреймтайм без микрофризов и мгновенный отклик мыши.
-* 🎧 **Кристально чистый звук:** Профиль **Crisp EQ** выводит шаги врагов и чеку гранат на передний план, отсекая басовый гул взрывов. Стереоизоляция 75% обеспечивает точный азимут звука, фоновый шум меню и карты полностью отключен (`snd_menumap_volume 0.00`, `snd_musicvolume 0.00`), а 10-секундный таймер бомбы откалиброван на комфортные 12% (0.0144 — не глушит уши в клатче). Плавный 21-ступенчатый микшер громкости на `=` / `-` с моментальным цветным логом в консоли!
-* 🎯 **Турнирный прицел + Фикс оптики:** Красный `Static Cross 2/2/0` с точкой без обводки. Отключено раздражающее предупреждение при наведении на своих (`cl_crosshair_friendly_warning 0`), исправлен баг исчезающей точки в зуме **AUG / SG 553** (`cl_ironsight_dot_scale 1`), настроены чёткие риски AWP без мыла в движении и быстрая регулировка размера/зазора стрелками с шагом 1 px прямо в матче.
+* 🎧 **Кристально чистый звук:** Профиль **Crisp EQ** выводит шаги врагов и чеку гранат на передний план, `snd_surround_speakers 0` фиксирует стерео-наушники, `snd_steamaudio_enable_perspective_correction false` убирает искажения позиционирования при резких фликах, фоновый шум меню и карты отключён (`snd_menumap_volume 0.00`, `snd_musicvolume 0.00`), а 10-секундный таймер бомбы откалиброван на комфортные 12% (`0.0144`). Тихий 21-ступенчатый микшер громкости на `=` / `-` (и `Numpad +` / `-`) без лишних кликов и умный мут на `End` с восстановлением прошлого уровня!
+* 🎯 **Турнирный прицел + Фикс оптики:** Красный `Static Cross 2/2/0` с точкой без обводки. Отключено раздражающее предупреждение при наведении на своих (`cl_crosshair_friendly_warning 0`), исправлен баг исчезающей точки в зуме **AUG / SG 553** (`cl_ironsight_dot_scale 1`), настроены чёткие риски AWP без мыла в движении и быстрая регулировка размера/зазора стрелками с шагом `1 px` прямо в матче.
 * ⌨️ **Умные киберспортивные бинды:**
-  * 💣 **Мгновенный сброс пачки (`X`):** Дроп C4 под ноги или тиммейту за долю секунды без доставания бомбы в руки.
-  * 🤸 **Jumpthrow sh1ro (`Пробел + C / K`):** Идеальные раскидки гранат под большой палец со 100% повторяемостью.
+  * 💣 **Мгновенный сброс пачки (`C`):** Дроп C4 под ноги или тиммейту за долю секунды без доставания бомбы в руки.
+  * 🤸 **Jumpthrow sh1ro (`Пробел + K`):** Идеальные раскидки гранат со 100% повторяемостью.
+  * 💉 **Мед-шприц (`X`):** Быстрый выбор медицинского шприца (`slot12`).
   * 🔄 **Анатомическая инверсия `Shift / Ctrl`:** Приседание на длинный Shift снимает напряжение с мизинца при крауч-мувменте.
-  * 🔇 **Быстрый мут (`End`) & Режим Clutch (`F5`):** Мгновенно заглушить звук игры в дискорде или замутить тиммейтов в клатче одной кнопкой.
-  * 🧹 **Очистка консоли (`Home`) & Радио (`Delete`):** Чистая консоль в один клик и глушение радио-спама ботов/тиммейтов (`ignorerad`).
+  * 🔇 **Быстрый мут (`End`) & Режим Clutch (`F5`):** Мгновенно заглушить звук игры в дискорде с возвратом громкости или замутить тиммейтов в клатче одной кнопкой.
+  * 🧹 **Очистка консоли (`Home`) & Радио (`Delete`):** Чистый старт с `clear` без лишних ошибок `Unknown command` и глушение радио-спама ботов/тиммейтов (`ignorerad`).
   * 📸 **Скрытие HUD (`F8`) & SDR-статистика (`F9`):** Мгновенное скрытие интерфейса для чистых скриншотов (`toggle cl_drawhud 0 1`) и вывод расширенной сетевой телеметрии SDR в консоль.
   * 🖱️ **Классический скролл оружия:** Колёсико мыши (`MWHEELUP / MWHEELDOWN`) для быстрого выбора оружия, прыжок зафиксирован на пробел.
   * 🛒 **Возврат покупок (`Backspace`):** Мгновенная отмена всех покупок во фризтайме, если мискликнул в магазине.
 * 🖥️ **Соревновательный минимализм интерфейса:** Радар охватывает всю карту сразу (динамический зум на `MOUSE4`), вверху — 5 подробных карточек тиммейтов с HP и цветами, а весь отвлекающий визуальный мусор выключен.
-* 💬 **Умный чат (`F10`):** 30 отборных англоязычных трэш-ток фраз (без мата и банов) для деморализации соперников в соло-матчах.
+* 💬 **Добрый трэш-ток для сильверов (`F10`):** 30 выровненных вежливо-язвительных фраз тренера («иди разомнись в Aim Botz») — без мата, банов и репортов за токсичность.
 
 ---
 
@@ -92,7 +101,7 @@ ae
 | `cl_crosshairstyle` | `4` | Статический спортивный стиль (Static Cross — не расширяется при беге) |
 | `cl_crosshairsize` | `2` | Длина линий перекрестия (2 px) |
 | `cl_crosshairthickness` | `2` | Плотная толщина для идеальной читаемости на светлых текстурах |
-| `cl_crosshair_gap` | `0` | Нулевой зазор (перекрестие сфокусировано) |
+| `cl_crosshairgap` | `0` | Нулевой зазор (перекрестие сфокусировано) |
 | `cl_crosshairdot` | `1` | Чёткая точка в центре перекрестия |
 | `cl_crosshair_drawoutline` | `false` | Без внешней обводки — максимальная прозрачность рабочей зоны |
 | `cl_crosshair_t` | `false` | Классический 4-лучевой крест |
@@ -108,12 +117,12 @@ ae
 | `cl_show_observer_crosshair` | `2` | Отображение прицелов наблюдаемых игроков |
 
 > 🎛️ **Подстройка прицела на лету прямо в матче:**
-> * **Стрелки `↑` / `↓`:** Регулировка длины линий с шагом `1 px` (`incrementvar cl_crosshair_length / size`).
-> * **Стрелки `←` / `→`:** Регулировка зазора (Gap) с шагом `1 px` (`incrementvar cl_crosshair_gap / gap`).
+> * **Стрелки `↑` / `↓`:** Регулировка длины линий с шагом `1 px` (`incrementvar cl_crosshairsize`).
+> * **Стрелки `←` / `→`:** Регулировка зазора (Gap) с шагом `1 px` (`incrementvar cl_crosshairgap`).
 
 ```text
 // Установка прицела одной строкой в консоль игры:
-crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_crosshairthickness 2; cl_crosshair_gap 0; cl_crosshair_drawoutline 0; cl_crosshair_t 0; cl_crosshair_recoil 0; cl_crosshairalpha 255; cl_crosshaircolor_r 255; cl_crosshaircolor_g 0; cl_crosshaircolor_b 0; cl_crosshair_sniper_width 1; cl_sniper_show_inaccuracy 0; cl_ironsight_usecrosshaircolor 1; cl_ironsight_dot_scale 1; cl_crosshair_friendly_warning 0
+crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_crosshairthickness 2; cl_crosshairgap 0; cl_crosshair_drawoutline 0; cl_crosshair_t 0; cl_crosshair_recoil 0; cl_crosshairalpha 255; cl_crosshaircolor_r 255; cl_crosshaircolor_g 0; cl_crosshaircolor_b 0; cl_crosshair_sniper_width 1; cl_sniper_show_inaccuracy 0; cl_ironsight_usecrosshaircolor 1; cl_ironsight_dot_scale 1; cl_crosshair_friendly_warning 0
 ```
 
 ---
@@ -127,10 +136,10 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 | **`Пробел`** | `+jump` | **Прыжок** соревновательный |
 | **`MWHEELUP`** | `invprev` | Предыдущее оружие (скролл колеса вверх) |
 | **`MWHEELDOWN`** | `invnext` | Следующее оружие (скролл колеса вниз) |
-| **`C` / `K`** | `-attack` | **Jumpthrow** — бросок гранаты в прыжке под большой палец (схема sh1ro) |
+| **`K`** | `-attack` | **Jumpthrow** — бросок гранаты в прыжке (схема sh1ro: `Пробел + K`) |
 | **`H`** | `switchhands` | **Смена ведущей руки** (левая / правая) для открытия узких углов |
-| **`Стрелки ↑ ↓`** | `incrementvar cl_crosshair_length` | Регулировка длины линий прицела на лету (шаг 1 px) |
-| **`Стрелки ← →`** | `incrementvar cl_crosshair_gap` | Регулировка зазора прицела на лету (сузить / расширить Gap, шаг 1 px) |
+| **`Стрелки ↑ ↓`** | `incrementvar cl_crosshairsize` | Регулировка длины линий прицела на лету (шаг `1 px`) |
+| **`Стрелки ← →`** | `incrementvar cl_crosshairgap` | Регулировка зазора прицела на лету (шаг `1 px`) |
 
 ---
 
@@ -138,8 +147,8 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 
 | Клавиша | Команда / Алиас | Назначение |
 | :--- | :--- | :--- |
-| **`X`** | `+bomb-drop` | **Мгновенный сброс C4** под ноги или тиммейту без доставания бомбы в руки |
-| **`CapsLock`** | `slot12` | Быстрый выбор аптечки / медицинского шприца (Healthshot) |
+| **`C`** | `+bomb-drop` | **Мгновенный сброс C4** под ноги или тиммейту без доставания бомбы в руки |
+| **`X`** | `slot12` | Быстрый выбор аптечки / медицинского шприца (Healthshot) |
 | **`MOUSE4`** | `toggle cl_radar_scale` | **Динамический зум радара** (0.35 вся карта ↔ 0.70 плент в смоку) |
 | **`Left Alt`** | `+voicerecord` | Кнопка рации голосового чата (Push-to-Talk) |
 | **`T`** | `+spray_menu` | Меню нанесения граффити |
@@ -165,16 +174,16 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 
 | Клавиша | Команда / Алиас | Назначение |
 | :--- | :--- | :--- |
-| **`End`** | `mute_toggle` | **Полный мут / анмут звука игры** (удобно в дискорде или в лобби) |
+| **`End`** | `mute_toggle` | **Полный мут / анмут звука игры** (возвращает последний уровень громкости) |
 | **`Home`** | `clear` | **Очистка консоли** разработчика в один клик |
 | **`MOUSE5`** | `voiceToggle` | Отключение / включение голосового чата команды |
 | **`F5`** | `clutch_mode_toggle` | **Режим Clutch** — заглушить тиммейтов до конца текущего раунда |
-| **`=` / `-`** | `volumeUp` / `volumeDown` | Плавная регулировка общей громкости игры с шагом 5% (с логом в консоль) |
+| **`=` / `-`** | `volumeUp` / `volumeDown` | Тихий микшер громкости шаг 5% (также `Numpad +` / `Numpad -`) |
 | **`F8`** | `toggle cl_drawhud 0 1` | **Скрыть / показать весь интерфейс HUD** (для чистых скриншотов) |
 | **`F9`** | `net_connections_stats` | **Детальная статистика SDR-соединений** сети в консоль |
 | **`[`** | `debug-hud` | Переключение телеметрии (FPS, Ping, Packet Loss, графики) |
 | **`]`** | `debug-console` | Сетевая диагностика тикрейта и серверов в консоль |
-| **`F10`** | `tt` | **Отправить трэш-ток фразу в чат** (30 EN Savage фраз по кругу) |
+| **`F10`** | `tt` | **Отправить трэш-ток фразу в чат** (30 EN фраз тренера по кругу) |
 
 ---
 
@@ -184,22 +193,22 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 
 ```text
 cs2-autoexec/
-├── autoexec.cfg            # Главный загрузочный файл с фиксацией параметров
+├── autoexec.cfg            # Главный загрузочный файл (clear перед printMsg, без лишнего host_writeconfig)
 ├── knifeMenu.cfg           # Интерактивное меню выдачи кастомных ножей
 ├── autoexec/               # Модульные конфиги по направлениям
 │   ├── aliases.cfg         # Алиасы, быстрые команды и шорткаты
-│   ├── audio.cfg           # Акустика Crisp EQ, L/R 75%, 21-ступенчатый микшер с цветным логом
+│   ├── audio.cfg           # Стерео наушники, Crisp EQ, perspective false, тихий микшер (=/- и End)
 │   ├── buybinds.cfg        # Бинды закупки, возврат покупок, глушение радио
 │   ├── crosshair.cfg       # Спортивный прицел 2/2/0, фикс точки AUG/SG, friendly warning 0
 │   ├── game.cfg            # Игровой процесс, настройки лобби, joystick 0 (zero stutter)
 │   ├── hud.cfg             # Радар, телеметрия, карточки игроков вверху
-│   ├── keybinds.cfg        # Полная соревновательная раскладка клавиатуры и мыши
-│   ├── mouse_sensitivity.cfg # Сенса, множители осей и масштабирование зума
-│   ├── network.cfg         # Sub-tick, rate 1000000, буферизация 0
+│   ├── keybinds.cfg        # Полная соревновательная раскладка (без конфликтов и <unbound>)
+│   ├── mouse_sensitivity.cfg # Сенса (1.04 @ 800 DPI), множители осей и масштабирование зума
+│   ├── network.cfg         # Sub-tick, rate 1000000, буферизация 0, прямое UDP (-1)
 │   ├── printMsg.cfg        # Цветная статус-панель в консоли при загрузке
-│   ├── trash_talk.cfg      # 30 отборных англоязычных Savage Rage фраз для F10
+│   ├── trash_talk.cfg      # 30 выровненных EN-фраз доброго трэштока для F10 (без репортов)
 │   ├── video.cfg           # Zero Lag (sleep 0), гамма 2.06, battery_saver false
-│   └── viewmodel.cfg       # Кастомный вид оружия + cl_usenewbob false (минимальная тряска)
+│   └── viewmodel.cfg       # Кастомный вид рук и оружия (без устаревшей cl_usenewbob)
 ├── gamemodes/              # Тренировочные режимы для локального сервера
 │   ├── training.cfg        # Практика раскидок (бесконечные гранаты, траектории)
 │   ├── warmup.cfg          # Разминочный DM-режим с мгновенным респауном

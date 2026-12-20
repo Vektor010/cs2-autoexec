@@ -84,6 +84,11 @@ Tested on **RTX 5080 + Ryzen 7 9850X3D** at **`1920x1440`** (`fpsheaven` / `BY A
 4. **Forced `16x AF` / `Quality` Texture Filtering in Driver — Keep `High performance (20)` + `Anisotropic filtering mode = Application-controlled (0)`!** Prevents driver overhead while letting you pick `4x`/`8x` inside CS2 so angled surfaces stay sharp.
 5. **VSync & Global G-SYNC — Force Off!** Prevents 240 FPS caps and input lag (`fps_max 0`).
 
+### ⚡ Full System Stack Behind This Benchmark
+A game config alone cannot hit `1122.2 FPS / 425.0 P1` if Windows background services and power-saving timers throttle the CPU/GPU. Full optimization stack used in this test:
+- 🚀 **[Win11 Gaming & Latency Optimizer](https://github.com/Vektor010/windows-11-gaming-optimizer)** — Windows 11 gaming & low-latency optimizer (PCIe/GPU MSI mode, `MMCSS Games` priorities, USB/NVMe anti-sleep, telemetry cleanup, `NV-Global-Gaming.nip`, firewall/anti-cheat safe).
+- 🎛️ **[MSI Afterburner & RTSS Suite](https://github.com/Vektor010/msi-afterburner-rtss)** — automated **RTX 5080** undervolting, anti-cheat safe RTSS exclusions for CS2 (`EnableHooking=0`), and low-latency NVIDIA driver profile.
+
 ---
 
 ## 🚀 Quick Install (30 Seconds)

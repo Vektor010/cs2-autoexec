@@ -50,12 +50,39 @@
 
 ## 🌟 Esports Highlights
 
-* 🚀 **Zero Input Buffer:** `engine_no_focus_sleep 0`, `engine_low_latency_sleep_after_client_tick true`, `cl_net_buffer_ticks 0`, `battery_saver false`, `joystick 0`, `rate "1000000"`.
+* 🚀 **Zero Input Buffer:** `engine_no_focus_sleep 0`, `engine_low_latency_sleep_after_client_tick false`, `cl_net_buffer_ticks 0`, `battery_saver false`, `joystick 0`, `rate "1000000"`, plus `cl_disable_ragdolls 1`, `cl_autohelp 0`, `demo_flush 0`, `r_drawparticles 0`.
 * 🧹 **Clean 2026 CS2 Syntax:** Removed dead CS:GO leftovers (`cl_usenewbob`, `snd_mixahead`, legacy crosshair variables, `<unbound>` string binds) and unnecessary `host_writeconfig` cloud-save spam; startup console clears cleanly via `clear`.
 * 🎧 **Crisp EQ Footstep Audio:** `snd_headphone_eq 1` (Crisp), `snd_surround_speakers 0`, `snd_steamaudio_enable_perspective_correction false`, muted menu/map background (`0%`), calibrated 10s bomb warning (`0.0144`), silent 21-step volume mixer (<kbd>=</kbd> / <kbd>-</kbd> and <kbd>Numpad +</kbd> / <kbd>-</kbd>), plus <kbd>End</kbd> mute/restore of your last active volume.
 * 🎯 **Tournament Crosshair + Live Arrow Tuning:** Static red `2/2/0` with center dot, no outline, `cl_crosshair_friendly_warning 0`, restored **AUG / SG 553** zoom dot, sharp AWP scope lines, and instant `1 px` length/gap tuning on <kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd>.
 * ⌨️ **Conflict-Free Competitive Binds:** <kbd>Left Shift</kbd> crouch, <kbd>Left Ctrl</kbd> walk, <kbd>C</kbd> instant bomb drop, <kbd>X</kbd> healthshot, <kbd>Space</kbd> + <kbd>K</kbd> sh1ro jumpthrow, <kbd>Backspace</kbd> round refund.
 * 💬 **Friendly-Savage Coach Chat (<kbd>F10</kbd>):** 30 aligned sarcastic *Aim Botz* / Silver coaching lines safe for VAC Trust Factor.
+
+---
+
+---
+
+## 🏆 Benchmark Record (`1920x1440`) & What NOT to Enable
+
+<div align="center">
+  <img src="assets/cs2_benchmark_1122fps.png" alt="CS2 Benchmark 1122.2 FPS Avg / 425.0 P1" width="100%"/>
+</div>
+
+<br/>
+
+Tested on **RTX 5080 + Ryzen 7 9850X3D** at **`1920x1440`** (`fpsheaven` / `BY ANGEL`, 120s, 134,285 frames):
+
+| Stage | Avg FPS | 1% Low (`P1`) | `FrameTotal` (`Avg / P99`) |
+| :--- | :---: | :---: | :---: |
+| Baseline (Borderless + Reflex Boost) | `1018.3` | `394.2` | `0.98 / 2.54 ms` |
+| Exclusive Fullscreen + Reflex Off + Engine Tune | `1096.0` | `389.5` | `0.91 / 2.57 ms` |
+| **Final: NVIDIA Profile + App-Controlled AF** | **`1122.2`** | **`425.0`** | **`0.89 / 2.35 ms`** |
+
+### ❌ Settings You MUST Keep Disabled (to Avoid FPS & P1 Drops)
+1. **NVIDIA Reflex (`r_low_latency 2` On+Boost) — Keep `0` (Off)!** At 900–1100+ FPS, Reflex inserts `LowLatencySleep` pauses (up to `0.55–0.60 ms`/frame) that throttle both Avg FPS and 1% Low.
+2. **`engine_low_latency_sleep_after_client_tick` — Keep `false`!** Leaving CS2's default pacing yields higher Avg and cleaner P99 frametimes (`2.35 ms`).
+3. **Borderless Windowed (`nowindowborder 1`) — Always use Exclusive Fullscreen (`nowindowborder 0`)!** Saves ~75+ Avg FPS.
+4. **Forced `16x AF` / `Quality` Texture Filtering in Driver — Keep `High performance (20)` + `Anisotropic filtering mode = Application-controlled (0)`!** Prevents driver overhead while letting you pick `4x`/`8x` inside CS2 so angled surfaces stay sharp.
+5. **VSync & Global G-SYNC — Force Off!** Prevents 240 FPS caps and input lag (`fps_max 0`).
 
 ---
 
@@ -68,7 +95,7 @@
    ```
 3. Add Steam Launch Options:
    ```text
-   -novid -nojoy +exec autoexec
+   -novid -nojoy -full -forcenovsync +exec autoexec
    ```
 4. Launch CS2, open console (<kbd>~</kbd>), and type `ae` to verify the loaded layout panel.
 

@@ -64,7 +64,7 @@
 ## 🏆 Benchmark Record (`1920x1440`) & What NOT to Enable
 
 <div align="center">
-  <img src="assets/cs2_benchmark_1122fps.png" alt="CS2 Benchmark 1122.2 FPS Avg / 425.0 P1" width="100%"/>
+  <img src="assets/cs2_console_1122fps.png" alt="CS2 Benchmark 1122.2 FPS Avg / 425.0 P1" width="100%"/>
 </div>
 
 <br/>

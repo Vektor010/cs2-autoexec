@@ -88,6 +88,9 @@ Tested on **RTX 5080 + Ryzen 7 9850X3D** at **`1920x1440`** (`fpsheaven` / `BY A
 A game config alone cannot hit `1122.2 FPS / 425.0 P1` if Windows background services and power-saving timers throttle the CPU/GPU. Full optimization stack used in this test:
 - 🚀 **[Win11 Gaming & Latency Optimizer](https://github.com/Vektor010/windows-11-gaming-optimizer)** — Windows 11 gaming & low-latency optimizer (PCIe/GPU MSI mode, `MMCSS Games` priorities, USB/NVMe anti-sleep, telemetry cleanup, `NV-Global-Gaming.nip`, firewall/anti-cheat safe).
 - 🎛️ **[MSI Afterburner & RTSS Suite](https://github.com/Vektor010/msi-afterburner-rtss)** — automated **RTX 5080** undervolting, anti-cheat safe RTSS exclusions for CS2 (`EnableHooking=0`), and low-latency NVIDIA driver profile.
+- 🧠 **BIOS, RAM & PBO Tuning (ZenTimings + Curve Optimizer):** MSI MPG X870E EDGE TI WIFI (`1.A93`), FMax `5650 MHz`, per-core PBO CO (`-12/-4/-14/-7/-13/-13/-18/-16`), 64 GB DDR5 `6000 MT/s` 1:1 (`MCLK=UCLK=3000`, `FCLK=2000`), `CL28-36-36-40-76` `1T`, `GDM Off`, `PwrDwn Off`, `tRFC 360`, `tREFI 65535`, `Nitro 1/2/1`.
+
+![BIOS, RAM & PBO Timings (ZenTimings + Ryzen SDT)](assets/bios_ram_pbo_timings.png)
 
 ---
 

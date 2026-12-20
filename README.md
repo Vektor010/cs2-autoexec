@@ -93,6 +93,11 @@
 Один только конфиг CS2 не даст `1122.2 FPS / 425.0 P1`, если система перегружена фоновыми службами и энергосбережением. Для достижения максимального FPS и минимального инпут-лага использовался полный стек моих инструментов:
 - 🚀 **[Win11 Gaming & Latency Optimizer](https://github.com/Vektor010/windows-11-gaming-optimizer)** — главный оптимизатор Windows 11 для игр (перевод PCIe/GPU на MSI-прерывания, приоритеты `MMCSS Games`, отключение энергосбережения USB/NVMe, очистка телеметрии и фоновых служб, игровой профиль драйвера `NV-Global-Gaming.nip`, сохранение работы брандмауэра и античитов).
 - 🎛️ **[MSI Afterburner & RTSS Suite](https://github.com/Vektor010/msi-afterburner-rtss)** — автоматический андервольтинг **RTX 5080**, оверлей с безопасными исключениями для CS2 (`EnableHooking=0`) и профиль драйвера NVIDIA.
+- 🧠 **Настройки BIOS, ОЗУ и PBO (ZenTimings + Curve Optimizer):**
+  - **Плата / BIOS:** MSI MPG X870E EDGE TI WIFI (`1.A93` / AGESA 1.3.0.1d), FMax `5650 MHz`, PBO Curve Optimizer поядерно (`-12 / -4 / -14 / -7 / -13 / -13 / -18 / -16`).
+  - **ОЗУ:** 64 GB DDR5 `6000 MT/s` 1:1 (`MCLK=UCLK=3000`, `FCLK=2000`), первичные `CL28-36-36-40-76` `1T`, `GDM Disabled`, `Power Down Disabled`, `tRFC 360`, `tREFI 65535`, `Nitro 1/2/1`.
+
+![BIOS, ОЗУ и PBO тайминги (ZenTimings + Ryzen SDT)](assets/bios_ram_pbo_timings.png)
 
 ---
 

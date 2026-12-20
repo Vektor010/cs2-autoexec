@@ -64,7 +64,7 @@
 ## 🏆 Рекордный тест FPS (`1920x1440`) и что НЕЛЬЗЯ включать
 
 <div align="center">
-  <img src="assets/cs2_console_1122fps.png" alt="CS2 Benchmark 1122.2 FPS Avg / 425.0 P1" width="100%"/>
+  <img src="assets/cs2_vprof_1122fps.png" alt="CS2 Benchmark 1122.2 FPS Avg / 425.0 P1" width="100%"/>
 </div>
 
 <br/>

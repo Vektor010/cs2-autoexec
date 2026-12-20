@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=820&lines=CS2+COMPETITIVE+AUTOEXEC+v1.3.0;ZERO+INPUT+LAG+%C2%B7+SUB-TICK+PRECISION;650%2B+FPS+%C2%B7+CRISP+EQ+%C2%B7+SMART+KEYBINDS;PREMIER+%26+FACEIT+TOURNAMENT+CONFIG" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=820&lines=CS2+COMPETITIVE+AUTOEXEC+v1.3.1;ZERO+INPUT+LAG+%C2%B7+SUB-TICK+PRECISION;650%2B+FPS+%C2%B7+CRISP+EQ+%C2%B7+SMART+KEYBINDS;PREMIER+%26+FACEIT+TOURNAMENT+CONFIG" alt="Typing SVG"/>
 
 # ⚡ CS2 Competitive Autoexec 2026
 
@@ -24,7 +24,7 @@
 
 <br/><br/>
 
-[![Release](https://img.shields.io/badge/Release-v1.3.0-16A34A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v1.3.1-16A34A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
 [![Game](https://img.shields.io/badge/CS2-Source_2_Sub--Tick-EA580C?style=for-the-badge&logo=counter-strike&logoColor=white)](#)
 [![Latency](https://img.shields.io/badge/Input_Lag-Zero_Buffer-0284C7?style=for-the-badge)](#)
 [![Audio](https://img.shields.io/badge/Audio-Crisp_EQ-10B981?style=for-the-badge)](#)
@@ -94,7 +94,7 @@
 ## 🚀 Быстрая установка (для новичков за 30 секунд)
 
 ### Шаг 1 — Скачай готовый архив
-Перейди в **[Releases (Latest v1.3.0)](https://github.com/Vektor010/cs2-autoexec/releases/latest)** и скачай файл **`autoexec.zip`**.
+Перейди в **[Releases (Latest v1.3.1)](https://github.com/Vektor010/cs2-autoexec/releases/latest)** и скачай файл **`autoexec.zip`**.
 
 ### Шаг 2 — Распакуй в папку `cfg` игры
 Содержимое архива (`autoexec.cfg`, `knifeMenu.cfg`, папки `autoexec/` и `gamemodes/`) скопируй по пути:

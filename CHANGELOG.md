@@ -2,7 +2,7 @@
 
 All notable changes to **CS2 Competitive Autoexec 2026** are documented in this file.
 
-## [1.3.0] - 2026-12-20
+## [1.3.1] - 2026-12-20
 
 ### Improved & Benchmarked
 - **CS2 Benchmark Record (`1920x1440`, RTX 5080 + Ryzen 7 9850X3D):** **`Avg = 1122.2 FPS` / `P1 (1% Low) = 425.0 FPS`** (`FrameTotal Avg = 0.89 ms`, `P99 = 2.35 ms`).

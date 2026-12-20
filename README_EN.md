@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=820&lines=CS2+COMPETITIVE+AUTOEXEC+v1.3.0;ZERO+INPUT+LAG+%C2%B7+SUB-TICK+PRECISION;650%2B+FPS+%C2%B7+CRISP+EQ+%C2%B7+SMART+KEYBINDS;PREMIER+%26+FACEIT+TOURNAMENT+CONFIG" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=820&lines=CS2+COMPETITIVE+AUTOEXEC+v1.3.1;ZERO+INPUT+LAG+%C2%B7+SUB-TICK+PRECISION;650%2B+FPS+%C2%B7+CRISP+EQ+%C2%B7+SMART+KEYBINDS;PREMIER+%26+FACEIT+TOURNAMENT+CONFIG" alt="Typing SVG"/>
 
 # ⚡ CS2 Competitive Autoexec 2026
 
@@ -24,7 +24,7 @@
 
 <br/><br/>
 
-[![Release](https://img.shields.io/badge/Release-v1.3.0-16A34A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v1.3.1-16A34A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
 [![Game](https://img.shields.io/badge/CS2-Source_2_Sub--Tick-EA580C?style=for-the-badge&logo=counter-strike&logoColor=white)](#)
 [![Latency](https://img.shields.io/badge/Input_Lag-Zero_Buffer-0284C7?style=for-the-badge)](#)
 [![Audio](https://img.shields.io/badge/Audio-Crisp_EQ-10B981?style=for-the-badge)](#)
@@ -88,7 +88,7 @@ Tested on **RTX 5080 + Ryzen 7 9850X3D** at **`1920x1440`** (`fpsheaven` / `BY A
 
 ## 🚀 Quick Install (30 Seconds)
 
-1. Download **`autoexec.zip`** from [**Releases (Latest v1.3.0)**](https://github.com/Vektor010/cs2-autoexec/releases/latest).
+1. Download **`autoexec.zip`** from [**Releases (Latest v1.3.1)**](https://github.com/Vektor010/cs2-autoexec/releases/latest).
 2. Extract its contents directly into your CS2 `cfg\` folder:
    ```text
    <SteamLibrary>\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg\

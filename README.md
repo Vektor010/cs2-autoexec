@@ -49,7 +49,7 @@
 3. Open **Steam** → **Library** → Right-click **Counter-Strike 2** → **Properties** → **Launch Options** and add:
 
 ```text
--novid -nojoy -full -forcenovsync +exec autoexec
++exec autoexec -nojoy -full -forcenovsync -novid
 ```
 
 | Launch Option | What It Does & Advantage |

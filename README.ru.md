@@ -49,7 +49,7 @@
 3. Откройте **Steam** → **Библиотека** → ПКМ по **Counter-Strike 2** → **Свойства** → **Параметры запуска** и укажите:
 
 ```text
--novid -nojoy -full -forcenovsync +exec autoexec
++exec autoexec -nojoy -full -forcenovsync -novid
 ```
 
 | Параметр | Что делает и какое преимущество даёт |

@@ -56,7 +56,7 @@
 | :--- | :--- |
 | **`+exec autoexec`** | **Activates this config automatically** every time CS2 starts (loads `autoexec.cfg` and all 13 modules). |
 | **`-nojoy`** | Disables joystick/gamepad polling so the game does not waste background input cycles. |
-| **`-full`** | Forces **Exclusive Fullscreen** mode (`+77.7 FPS` in our test vs. Borderless Windowed) for lower input latency. |
+| **`-full`** | Forces **Exclusive Fullscreen** mode for lower input latency and cleaner frame pacing compared to Borderless Windowed. |
 | **`-forcenovsync`** | Prevents VSync from capping FPS or adding frame delay. |
 | **`-novid`** | Skips the startup intro video so CS2 launches faster. |
 | **`-noreflex`** *(optional)* | Completely disables **NVIDIA Reflex** initialization at the engine level so game updates never re-enable `LowLatencySleep` (remove it if you want to toggle Reflex in the in-game menu). |
@@ -224,7 +224,7 @@ Tested on **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 6
 ### Settings to Keep Disabled at High FPS
 1. **NVIDIA Reflex (`r_low_latency 2`):** Inserts `LowLatencySleep` (up to `0.60 ms`/frame) at 1000+ FPS — keep `r_low_latency 0`.
 2. **`engine_low_latency_sleep_after_client_tick true`:** Keep `false`.
-3. **Borderless Windowed (`nowindowborder 1`):** Use Exclusive Fullscreen (`nowindowborder 0`, `+77.7 FPS` in testing).
+3. **Borderless Windowed (`nowindowborder 1`):** Use Exclusive Fullscreen (`nowindowborder 0`) for lower input latency and cleaner frame pacing.
 4. **Forced `16x AF` / `Quality` in Driver:** Keep `High performance (20)` + `Application-controlled (0)`.
 5. **VSync & Global G-SYNC:** Force Off (`fps_max 0`).
 

@@ -36,10 +36,18 @@
 
 ## Quick Installation
 
-1. Go to **[Releases (v1.4.0)](https://github.com/Vektor010/cs2-autoexec/releases/latest)** and download your preferred archive:
-   - **`autoexec-en-v1.4.0.zip`** — English comments & console cheat sheet
-   - **`autoexec-ru-v1.4.0.zip`** — Russian comments & console cheat sheet (`ru/`)
-2. Extract the archive contents (`autoexec.cfg`, `knifeMenu.cfg`, `autoexec/`, and `gamemodes/`) into your CS2 `cfg` directory:
+### Option A — 1-Click Installer (Recommended for Beginners)
+1. Go to **[Releases (v1.5.0)](https://github.com/Vektor010/cs2-autoexec/releases/latest)** and download your preferred archive:
+   - **`autoexec-en-v1.5.0.zip`** — English comments & console cheat sheet
+   - **`autoexec-ru-v1.5.0.zip`** — Russian comments & console cheat sheet (`ru/`)
+2. Extract anywhere and run **[`Install-Autoexec.bat`](Install-Autoexec.bat)**:
+   - Automatically finds your CS2 `cfg\` folder via Steam `libraryfolders.vdf`.
+   - Backs up your existing `cfg` files into `backup_autoexec_<timestamp>\`.
+   - Lets you choose **EN / RU**, a **Crosshair Preset** (`Red 2/2/0 + Dot`, `Pro Green 2/1/-2`, or `Cyan 1.5/1/-1 + Dot`), and your **mouse DPI** (auto-calculates `832 eDPI`).
+   - Optionally checks `cs2_video.txt` and sets **Exclusive Fullscreen** (`nowindowborder "0"`) + **Reflex Off** (`r_low_latency "0"`).
+
+### Option B — Manual Installation
+1. Extract `autoexec.cfg`, `knifeMenu.cfg`, `autoexec/`, and `gamemodes/` directly into your CS2 `cfg` directory:
 
 ```text
 <SteamLibrary>\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg\
@@ -48,7 +56,7 @@
 > [!NOTE]
 > Make sure `autoexec.cfg` and the `autoexec\` folder sit directly inside `cfg\` (not `cfg\autoexec\autoexec.cfg`). Main `.cfg` files at the repository root have **English** comments and console output; a full **Russian-commented** copy is available in [`ru/`](ru/) with identical binds and settings.
 
-3. Open **Steam** → **Library** → Right-click **Counter-Strike 2** → **Properties** → **Launch Options** and add:
+2. Open **Steam** → **Library** → Right-click **Counter-Strike 2** → **Properties** → **Launch Options** and add:
 
 ```text
 +exec autoexec -nojoy -full -forcenovsync -novid -noreflex
@@ -66,7 +74,11 @@
 > [!TIP]
 > After launching CS2, double-check **Settings → Video → Display Mode** and make sure **Fullscreen** is selected (`cs2_video.txt` can occasionally revert to Fullscreen Windowed after updates).
 
-4. Launch CS2, open the console with <kbd>~</kbd>, and type `ae` to display the loaded module and keybind summary.
+3. Launch CS2, open the console with <kbd>~</kbd>, and type `ae` to display the loaded module and keybind summary:
+
+<div align="center">
+  <img src="assets/cs2_console_preview.svg" width="100%" alt="CS2 Console Output Preview for ae command"/>
+</div>
 
 ---
 
@@ -138,6 +150,7 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 | `cl_sniper_show_inaccuracy` | `0` | Crisp thin AWP / Scout scope lines without blur |
 | `cl_ironsight_dot_scale` | `1` | Clean colored sight dot inside AUG / SG 553 scopes |
 | `cl_crosshair_friendly_warning` | `0` | Disables distracting friendly-fire warning indicator |
+| `ch_red` / `ch_green` / `ch_cyan` | Console alias | Instant console switch between Red `2/2/0`, Pro Green `2/1/-2`, and Cyan `1.5/1/-1` |
 
 ---
 

@@ -2,6 +2,17 @@
 
 All notable changes to **CS2 Competitive Autoexec 2026** are documented in this file.
 
+## [1.5.0] - 2026-12-26
+
+### Added
+- **1-Click Installer (`Install-Autoexec.bat` & `Install-Autoexec.ps1`):**
+  - Auto-detects Steam and CS2 `cfg\` path via `libraryfolders.vdf`.
+  - Creates a timestamped backup (`backup_autoexec_<timestamp>\`) before overwriting any existing config.
+  - Interactive **EN / RU** language selection, **3 Crosshair Presets**, **mouse DPI → 832 eDPI** calculator, and optional `cs2_video.txt` check/fix for Exclusive Fullscreen (`nowindowborder "0"`) and Reflex Off (`r_low_latency "0"`).
+- **Live Console Crosshair Presets (`autoexec/crosshair.cfg` & `ru/autoexec/crosshair.cfg`):** Added `ch_red`, `ch_green`, and `ch_cyan` aliases for instant switching in CS2 console.
+- **GitHub Actions Auto-Release (`.github/workflows/release.yml`):** Automatically validates EN/RU `.cfg` parity (0 Cyrillic in EN), builds `autoexec-en-<tag>.zip` and `autoexec-ru-<tag>.zip`, and publishes the GitHub Release on `v*` tags.
+- **Console Output Preview (`assets/cs2_console_preview.svg` & `.ru.svg`):** Added visual preview of the `ae` console cheat sheet in both READMEs.
+
 ## [1.4.0] - 2026-12-26
 
 ### Added & Redesigned

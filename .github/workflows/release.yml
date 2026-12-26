@@ -1,0 +1,84 @@
+name: Release EN & RU Autoexec Archives
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag (e.g. v1.5.0)'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate EN/RU .cfg parity & zero Cyrillic in EN
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $cyrillic = 0
+          Get-ChildItem "*.cfg", "autoexec\*.cfg", "gamemodes\*.cfg" | ForEach-Object {
+              $hits = (Select-String -Path $_.FullName -Pattern '[\u0400-\u04FF]').Count
+              if ($hits -gt 0) {
+                  Write-Error "Unexpected Cyrillic in EN file: $($_.FullName)"
+                  $cyrillic++
+              }
+          }
+          if ($cyrillic -gt 0) { exit 1 }
+
+          $root = (Get-Location).Path
+          $diffCount = 0
+          Get-ChildItem "$root\*.cfg", "$root\autoexec\*.cfg", "$root\gamemodes\*.cfg" | ForEach-Object {
+              $rel = $_.FullName.Substring($root.Length + 1)
+              $ruPath = Join-Path "$root\ru" $rel
+              if (-not (Test-Path $ruPath)) { Write-Error "Missing RU counterpart: $rel"; $diffCount++; return }
+              $enLines = (Get-Content $_.FullName -Encoding UTF8) | ForEach-Object { ($_ -replace '//.*$','').Trim() } | Where-Object { $_ -ne '' -and $_ -notmatch '^echo\s' }
+              $ruLines = (Get-Content $ruPath -Encoding UTF8) | ForEach-Object { ($_ -replace '//.*$','').Trim() } | Where-Object { $_ -ne '' -and $_ -notmatch '^echo\s' }
+              $enNorm = $enLines | ForEach-Object { $_ -replace 'echo [^";]+', 'echo MSG' }
+              $ruNorm = $ruLines | ForEach-Object { $_ -replace 'echo [^";]+', 'echo MSG' }
+              $cmp = Compare-Object $enNorm $ruNorm
+              if ($cmp) {
+                  Write-Error "Command mismatch between EN and RU in $rel"
+                  $diffCount++
+              }
+          }
+          if ($diffCount -gt 0) { exit 1 }
+          Write-Host "EN/RU parity verified (0 diffs, 0 Cyrillic in EN)."
+
+      - name: Build EN and RU zip archives
+        id: build
+        shell: pwsh
+        run: |
+          $tag = if ("${{ github.event.inputs.tag }}" -ne "") { "${{ github.event.inputs.tag }}" } else { "${{ github.ref_name }}" }
+          echo "tag=$tag" >> $env:GITHUB_OUTPUT
+
+          New-Item -ItemType Directory -Force -Path "dist\en", "dist\ru" | Out-Null
+
+          Copy-Item "autoexec.cfg", "knifeMenu.cfg", "Install-Autoexec.bat", "Install-Autoexec.ps1" "dist\en\" -Force
+          Copy-Item "autoexec" "dist\en\autoexec" -Recurse -Force
+          Copy-Item "gamemodes" "dist\en\gamemodes" -Recurse -Force
+
+          Copy-Item "ru\autoexec.cfg", "ru\knifeMenu.cfg", "Install-Autoexec.bat", "Install-Autoexec.ps1" "dist\ru\" -Force
+          Copy-Item "ru\autoexec" "dist\ru\autoexec" -Recurse -Force
+          Copy-Item "ru\gamemodes" "dist\ru\gamemodes" -Recurse -Force
+
+          Compress-Archive -Path "dist\en\*" -DestinationPath "dist\autoexec-en-$tag.zip" -Force
+          Compress-Archive -Path "dist\ru\*" -DestinationPath "dist\autoexec-ru-$tag.zip" -Force
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.build.outputs.tag }}
+          name: "⚡ CS2 Competitive Autoexec 2026 (${{ steps.build.outputs.tag }} · EN / RU)"
+          generate_release_notes: true
+          files: |
+            dist/autoexec-en-${{ steps.build.outputs.tag }}.zip
+            dist/autoexec-ru-${{ steps.build.outputs.tag }}.zip

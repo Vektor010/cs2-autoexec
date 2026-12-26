@@ -13,7 +13,7 @@
 [![English](https://img.shields.io/badge/Language-English-A78BFA?style=for-the-badge&labelColor=080D18)](README.md)
 [![Release](https://img.shields.io/github/v/release/Vektor010/cs2-autoexec?style=for-the-badge&color=43D9A3&labelColor=080D18)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
 [![CS2](https://img.shields.io/badge/CS2-Source_2_Sub--Tick-EA580C?style=for-the-badge&labelColor=080D18)](#возможности)
-[![License](https://img.shields.io/badge/License-MIT-568CFF?style=for-the-badge&labelColor=080D18)](#архитектура-конфига)
+[![License: MIT](https://img.shields.io/badge/License-MIT-568CFF?style=for-the-badge&labelColor=080D18)](LICENSE)
 
 <br/>
 
@@ -261,6 +261,6 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 [![GitHub](https://img.shields.io/badge/GitHub-Vektor010-080D18?style=for-the-badge&logo=github&logoColor=42DDF5)](https://github.com/Vektor010)
 
 **⭐ Если проект оказался полезен — поставь [Star](https://github.com/Vektor010/cs2-autoexec/stargazers) репозиторию и заходи в наш [Telegram](https://t.me/nexcorepc/)!**  
-`Vektor010 · NexCore PC Ecosystem · 2026`
+Проект распространяется под **[лицензией MIT](LICENSE)**.
 
 </div>

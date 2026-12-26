@@ -13,7 +13,7 @@
 [![Русский](https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-42DDF5?style=for-the-badge&labelColor=080D18)](README.ru.md)
 [![Release](https://img.shields.io/github/v/release/Vektor010/cs2-autoexec?style=for-the-badge&color=43D9A3&labelColor=080D18)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
 [![CS2](https://img.shields.io/badge/CS2-Source_2_Sub--Tick-EA580C?style=for-the-badge&labelColor=080D18)](#features)
-[![License](https://img.shields.io/badge/License-MIT-568CFF?style=for-the-badge&labelColor=080D18)](#configuration-architecture)
+[![License: MIT](https://img.shields.io/badge/License-MIT-568CFF?style=for-the-badge&labelColor=080D18)](LICENSE)
 
 <br/>
 
@@ -261,6 +261,6 @@ Tested on **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 6
 [![GitHub](https://img.shields.io/badge/GitHub-Vektor010-080D18?style=for-the-badge&logo=github&logoColor=42DDF5)](https://github.com/Vektor010)
 
 **⭐ If this repository helped your setup — drop a [Star](https://github.com/Vektor010/cs2-autoexec/stargazers) and join our [Telegram](https://t.me/nexcorepc/) community!**  
-`Vektor010 · NexCore PC Ecosystem · 2026`
+Released under the **[MIT License](LICENSE)**.
 
 </div>

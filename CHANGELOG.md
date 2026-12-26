@@ -2,6 +2,18 @@
 
 All notable changes to **CS2 Competitive Autoexec 2026** are documented in this file.
 
+## [1.4.0] - 2026-12-26
+
+### Added & Redesigned
+- **Bilingual EN & RU Config Packs:**
+  - Translated all root `.cfg` comments, console output (`audio.cfg`, `hud.cfg`), and the startup keybind cheat sheet (`autoexec/printMsg.cfg`) into **English** for international players.
+  - Preserved the complete **Russian-commented** `.cfg` pack and Russian console cheat sheet inside [`ru/`](ru/) with 100% identical binds, aliases, and Source 2 ConVars.
+  - Release now ships **2 ready-to-extract archives**: `autoexec-en-v1.4.0.zip` (English) and `autoexec-ru-v1.4.0.zip` (Russian).
+- **Unified Vektor010 Fluent Presentation (`README.md` & `README.ru.md`):**
+  - Promoted English `README.md` as primary for SEO and moved Russian documentation to `README.ru.md`.
+  - Replaced heavy/mixed assets with lightweight Fluent CS2 SVG banners and architecture diagrams (`cs2_hero_banner.svg`, `cs2_architecture.svg`, `cs2_crosshair_hud.svg` + `.ru.svg` variants) and unified `for-the-badge` action/social buttons.
+  - Added beginner-friendly explanations, Steam launch options breakdown (`+exec autoexec -nojoy -full -forcenovsync -novid -noreflex`), and [`LICENSE`](LICENSE) (MIT).
+
 ## [1.3.1] - 2026-12-20
 
 ### Improved & Benchmarked

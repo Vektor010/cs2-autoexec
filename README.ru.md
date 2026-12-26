@@ -36,7 +36,9 @@
 
 ## Быстрая установка
 
-1. Перейдите на страницу **[Releases (v1.3.1)](https://github.com/Vektor010/cs2-autoexec/releases/latest)** и скачайте архив **`autoexec.zip`**.
+1. Перейдите на страницу **[Releases (v1.4.0)](https://github.com/Vektor010/cs2-autoexec/releases/latest)** и скачайте нужный архив:
+   - **`autoexec-ru-v1.4.0.zip`** — русские комментарии и шпаргалка в консоли (`ru/`)
+   - **`autoexec-en-v1.4.0.zip`** — английские комментарии и шпаргалка в консоли
 2. Распакуйте содержимое (`autoexec.cfg`, `knifeMenu.cfg`, папки `autoexec/` и `gamemodes/`) в папку `cfg` игры:
 
 ```text

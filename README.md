@@ -1,223 +1,225 @@
 <div align="center">
 
-<img src="assets/cs2_hero_banner.ru.svg" width="100%" alt="CS2 Competitive Autoexec — модульный турнирный конфиг для Counter-Strike 2"/>
+<img src="assets/cs2_hero_banner.svg" width="100%" alt="CS2 Competitive Autoexec — Modular Counter-Strike 2 Configuration Suite"/>
 
 # CS2 Competitive Autoexec
 
-**Модульный турнирный конфиг для Counter-Strike 2 на базе Source 2 Sub-Tick**  
-*Минимальная задержка ввода, чистый звук шагов (Crisp EQ), статический прицел 2/2/0, 13 независимых модулей и 7 тренировочных режимов для Premier и Faceit.*
+**Modular Tournament-Grade Configuration Suite for Counter-Strike 2 (Source 2 Sub-Tick)**  
+*Minimal input buffer, crisp footstep audio (Crisp EQ), static 2/2/0 crosshair, 13 independent modules, and 7 practice modes built for Premier and Faceit.*
 
 <br/>
 
-[![Русский](https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-42DDF5?style=for-the-badge&labelColor=080D18)](README.md)
-[![English](https://img.shields.io/badge/Language-English-A78BFA?style=for-the-badge&labelColor=080D18)](README_EN.md)
+[![English](https://img.shields.io/badge/Language-English-A78BFA?style=for-the-badge&labelColor=080D18)](README.md)
+[![Русский](https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-42DDF5?style=for-the-badge&labelColor=080D18)](README.ru.md)
 [![Release](https://img.shields.io/github/v/release/Vektor010/cs2-autoexec?style=for-the-badge&color=43D9A3&labelColor=080D18)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
-[![CS2](https://img.shields.io/badge/CS2-Source_2_Sub--Tick-EA580C?style=for-the-badge&labelColor=080D18)](#возможности)
-[![License](https://img.shields.io/badge/License-MIT-568CFF?style=for-the-badge&labelColor=080D18)](#архитектура-конфига)
+[![CS2](https://img.shields.io/badge/CS2-Source_2_Sub--Tick-EA580C?style=for-the-badge&labelColor=080D18)](#features)
+[![License](https://img.shields.io/badge/License-MIT-568CFF?style=for-the-badge&labelColor=080D18)](#configuration-architecture)
 
 <br/>
 
-<a href="https://github.com/Vektor010/cs2-autoexec/releases/latest"><img src="assets/btn_download.svg" alt="Скачать релиз v1.3.1" height="38"/></a>&nbsp;&nbsp;<a href="https://t.me/nexcorepc" target="_blank"><img src="assets/btn_telegram.svg" alt="Telegram-сообщество" height="38"/></a>&nbsp;&nbsp;<a href="https://github.com/Vektor010/cs2-autoexec/stargazers"><img src="assets/btn_star.svg" alt="Поставить Star" height="38"/></a>
+[![Download](https://img.shields.io/badge/Download-autoexec.zip_(v1.3.1)-080D18?style=for-the-badge&logo=github&logoColor=43D9A3&labelColor=475569)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
+[![Telegram](https://img.shields.io/badge/Telegram-@nexcorepc-080D18?style=for-the-badge&logo=telegram&logoColor=42DDF5&labelColor=475569)](https://t.me/nexcorepc)
+[![Star](https://img.shields.io/badge/Star-On_GitHub-080D18?style=for-the-badge&logo=github&logoColor=F59E0B&labelColor=475569)](https://github.com/Vektor010/cs2-autoexec/stargazers)
 
 <br/><br/>
 
-[Быстрая установка](#быстрая-установка) &nbsp;·&nbsp;
-[Возможности](#возможности) &nbsp;·&nbsp;
-[Архитектура конфига](#архитектура-конфига) &nbsp;·&nbsp;
-[Прицел и HUD](#прицел-и-hud) &nbsp;·&nbsp;
-[Клавиши и бинды](#клавиши-и-бинды) &nbsp;·&nbsp;
-[Настройки звука](#настройки-звука) &nbsp;·&nbsp;
-[Режимы тренировки](#режимы-тренировки) &nbsp;·&nbsp;
-[Бенчмарки](#бенчмарки) &nbsp;·&nbsp;
+[Quick Installation](#quick-installation) &nbsp;·&nbsp;
+[Features](#features) &nbsp;·&nbsp;
+[Configuration Architecture](#configuration-architecture) &nbsp;·&nbsp;
+[Crosshair & HUD](#crosshair--hud) &nbsp;·&nbsp;
+[Keybinds](#keybinds) &nbsp;·&nbsp;
+[Audio Settings](#audio-settings) &nbsp;·&nbsp;
+[Training Modes](#training-modes) &nbsp;·&nbsp;
+[Benchmarks](#benchmarks) &nbsp;·&nbsp;
 [FAQ](#faq) &nbsp;·&nbsp;
-[Telegram-сообщество](#telegram-сообщество)
+[Telegram Community](#telegram-community)
 
 </div>
 
 ---
 
 > [!TIP]
-> **Установка без ручной настройки:** все 13 модулей работают «из коробки» на любой раскладке клавиатуры (`RU` / `EN`) через аппаратные `scancode`. Каждый файл в папке `autoexec/` прокомментирован и при желании легко меняется под себя.
+> **Ready out of the box:** all 13 modules load automatically without manual setup and use hardware `scancode` bindings so keyboard layout switching (`EN` / `RU` / `EU`) never breaks controls. Every file inside `autoexec/` is cleanly structured and easy to customize.
 
 ---
 
-## Быстрая установка
+## Quick Installation
 
-1. Перейдите на страницу **[Releases (v1.3.1)](https://github.com/Vektor010/cs2-autoexec/releases/latest)** и скачайте архив **`autoexec.zip`**.
-2. Распакуйте содержимое (`autoexec.cfg`, `knifeMenu.cfg`, папки `autoexec/` и `gamemodes/`) в папку `cfg` игры:
+1. Go to **[Releases (v1.3.1)](https://github.com/Vektor010/cs2-autoexec/releases/latest)** and download **`autoexec.zip`**.
+2. Extract the archive contents (`autoexec.cfg`, `knifeMenu.cfg`, `autoexec/`, and `gamemodes/`) into your CS2 `cfg` directory:
 
 ```text
-<Диск>\SteamLibrary\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg\
+<SteamLibrary>\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg\
 ```
 
 > [!NOTE]
-> Внутри папки `cfg\` должны находиться файл `autoexec.cfg` и папка `autoexec\` рядом с ним (а не `cfg\autoexec\autoexec.cfg`).
+> Make sure `autoexec.cfg` and the `autoexec\` folder sit directly inside `cfg\` (not `cfg\autoexec\autoexec.cfg`).
 
-3. Откройте **Steam** → **Библиотека** → ПКМ по **Counter-Strike 2** → **Свойства** → **Параметры запуска** и укажите:
+3. Open **Steam** → **Library** → Right-click **Counter-Strike 2** → **Properties** → **Launch Options** and add:
 
 ```text
 -novid -nojoy -full -forcenovsync +exec autoexec
 ```
 
-4. Запустите CS2, откройте консоль клавишей <kbd>~</kbd> (<kbd>Ё</kbd>) и введите `ae` — на экране появится сводка загруженных модулей и горячих клавиш.
+4. Launch CS2, open the console with <kbd>~</kbd>, and type `ae` to display the loaded module and keybind summary.
 
 ---
 
-## Возможности
+## Features
 
-- **Минимальная задержка ввода (`Zero Buffer`):** отключены скрытые паузы движка (`engine_no_focus_sleep 0`, `engine_low_latency_sleep_after_client_tick false`, `cl_net_buffer_ticks 0`, `battery_saver false`, `joystick 0`), выставлен `rate "1000000"`, отключены лишние частицы и физика трупов (`cl_disable_ragdolls 1`, `cl_autohelp 0`, `demo_flush 0`, `r_drawparticles 0`).
-- **Чистый синтаксис CS2 (Source 2):** удалены устаревшие команды CS:GO (`cl_usenewbob`, `snd_mixahead`, legacy-переменные прицела и `<unbound>`-бинды), консоль очищается через `clear` после загрузки.
-- **Аппаратные `scancode`-бинды:** раскладка работает одинаково при включённой русской или английской раскладке Windows без конфликтов клавиш.
-- **Точное позиционирование звука (`Crisp EQ`):** пресет `snd_headphone_eq 1`, чистое стерео без виртуальной перспективы, 0% фоновой музыки, калиброванный 10-секундный таймер бомбы (`12%`) и 21-ступенчатый микшер громкости.
-- **Быстрый доступ к тренировкам:** 7 готовых режимов (`prac`, `warmup`, `kz`, `lkz`, `bhop`, `vv`, `uidemo`) и меню ножей `knife` (`sv_cheats 1`).
+- **Zero Input Buffer:** Disables hidden engine sleep and buffering (`engine_no_focus_sleep 0`, `engine_low_latency_sleep_after_client_tick false`, `cl_net_buffer_ticks 0`, `battery_saver false`, `joystick 0`), sets `rate "1000000"`, and trims unnecessary CPU overhead (`cl_disable_ragdolls 1`, `cl_autohelp 0`, `demo_flush 0`, `r_drawparticles 0`).
+- **Clean 2026 Source 2 Syntax:** Removes legacy CS:GO leftovers (`cl_usenewbob`, `snd_mixahead`, deprecated crosshair vars, and `<unbound>` string binds) and clears startup console noise via `clear`.
+- **Hardware `scancode` Keybinds:** Controls remain 100% consistent regardless of active Windows keyboard layout, with zero overlapping binds.
+- **Crisp Footstep Audio (`Crisp EQ`):** Uses `snd_headphone_eq 1`, forced stereo (`snd_surround_speakers 0`), disabled perspective correction, muted menu/round music (`0%`), calibrated 10s bomb warning (`12%`), and a 21-step quadratic volume mixer.
+- **Instant Practice Tooling:** Includes 7 ready-to-use modes (`prac`, `warmup`, `kz`, `lkz`, `bhop`, `vv`, `uidemo`) plus `knife` menu (`sv_cheats 1`).
 
 ---
 
-## Архитектура конфига
+## Configuration Architecture
 
-Конфиг разделён на **13 независимых модулей** и **7 тренировочных режимов** — никаких свалок в одном файле:
+The configuration is split into **13 independent modules** and **7 practice modes** instead of one cluttered monolithic file:
 
 <div align="center">
-  <img src="assets/cs2_architecture.ru.svg" width="100%" alt="Архитектура выполнения CS2 Competitive Autoexec"/>
+  <img src="assets/cs2_architecture.svg" width="100%" alt="CS2 Competitive Autoexec Modular Execution Flow"/>
 </div>
 
-| Файл / Папка | Назначение |
+| File / Folder | Purpose |
 | :--- | :--- |
-| [`autoexec.cfg`](autoexec.cfg) | Точка входа: сбрасывает старые бинды (`unbindall`), задаёт цвета консоли (`log_color`), подключает все 13 модулей и выводит шпаргалку. |
-| [`autoexec/aliases.cfg`](autoexec/aliases.cfg) | Команды консоли (`ae`, `prac`, `bhop`, `kz`, `lkz`, `vv`, `uidemo`, `comp`, `hax`, `rg`, `dc`, `q`) и алиасы `+bomb-drop`, `toggleNoclip`, `refundAll`. |
-| [`autoexec/audio.cfg`](autoexec/audio.cfg) | `Crisp EQ`, `snd_surround_speakers 0`, отключение музыки, 10-секундный таймер бомбы (`0.0144`), 21-ступенчатый микшер (`=/-`) и мут по `End`. |
-| [`autoexec/buybinds.cfg`](autoexec/buybinds.cfg) | Быстрая покупка по слотам Loadout и Numpad без пересечения с боевыми клавишами. |
-| [`autoexec/crosshair.cfg`](autoexec/crosshair.cfg) | Статический красный крест `2/2/0` с центральной точкой, тонкие риски AWP и точка в зуме AUG / SG 553. |
-| [`autoexec/game.cfg`](autoexec/game.cfg) | `developer 0`, `joystick 0`, отключение авто-съёма глушителя (`cl_silencer_mode 0`), настройки снайперок и наблюдения. |
-| [`autoexec/hud.cfg`](autoexec/hud.cfg) | Нецентрированный радар на всю карту (`0.40`), телеметрия просадок, диагностика сети на `[` и `]`. |
-| [`autoexec/keybinds.cfg`](autoexec/keybinds.cfg) | Вся соревновательная раскладка через `scancode` (стрелки `scancode79–82` отвязаны во избежание случайного сбития прицела). |
-| [`autoexec/mouse_sensitivity.cfg`](autoexec/mouse_sensitivity.cfg) | `sensitivity "1.04"` (`832 eDPI` @ `800 DPI`, `~50.0 см/360°`), `zoom_sensitivity_ratio "1.00"`, `m_yaw 0.022`. |
-| [`autoexec/network.cfg`](autoexec/network.cfg) | `rate "1000000"`, `cl_net_buffer_ticks 0`, `cq_buffer_bloat_msecs_max 64`, отключение клиентского прогноза попаданий. |
-| [`autoexec/trash_talk.cfg`](autoexec/trash_talk.cfg) | 30 вежливо-ироничных реплик на <kbd>F10</kbd>, не нарушающих правила и Trust Factor. |
+| [`autoexec.cfg`](autoexec.cfg) | Entry point: resets legacy binds (`unbindall`), sets console `log_color` channels, loads all 13 modules, and prints the summary. |
+| [`autoexec/aliases.cfg`](autoexec/aliases.cfg) | Console shortcuts (`ae`, `prac`, `bhop`, `kz`, `lkz`, `vv`, `uidemo`, `comp`, `hax`, `rg`, `dc`, `q`) and `+bomb-drop`, `toggleNoclip`, `refundAll`. |
+| [`autoexec/audio.cfg`](autoexec/audio.cfg) | `Crisp EQ`, `snd_surround_speakers 0`, music mute, 10s bomb warning (`0.0144`), 21-step mixer (`=/-`), and `End` mute toggle. |
+| [`autoexec/buybinds.cfg`](autoexec/buybinds.cfg) | Fast Loadout slot & Numpad buy binds without overlapping combat keys. |
+| [`autoexec/crosshair.cfg`](autoexec/crosshair.cfg) | Static red `2/2/0` crosshair with center dot, sharp AWP scope lines, and AUG / SG 553 zoom dot fix. |
+| [`autoexec/game.cfg`](autoexec/game.cfg) | `developer 0`, `joystick 0`, disabled auto silencer detach (`cl_silencer_mode 0`), sniper and observer settings. |
+| [`autoexec/hud.cfg`](autoexec/hud.cfg) | Uncentered full-map radar (`0.40`), frame-drop telemetry, `[` and `]` network diagnostics. |
+| [`autoexec/keybinds.cfg`](autoexec/keybinds.cfg) | Full competitive layout using hardware `scancode` mapping (arrow keys `scancode79–82` unbound to prevent accidental crosshair edits). |
+| [`autoexec/mouse_sensitivity.cfg`](autoexec/mouse_sensitivity.cfg) | `sensitivity "1.04"` (`832 eDPI` @ `800 DPI`, `~50.0 cm/360°`), `zoom_sensitivity_ratio "1.00"`, `m_yaw 0.022`. |
+| [`autoexec/network.cfg`](autoexec/network.cfg) | `rate "1000000"`, `cl_net_buffer_ticks 0`, `cq_buffer_bloat_msecs_max 64`, disabled client-side hit prediction. |
+| [`autoexec/trash_talk.cfg`](autoexec/trash_talk.cfg) | 30 aligned sarcastic coach lines bound to <kbd>F10</kbd>, safe for Trust Factor. |
 | [`autoexec/video.cfg`](autoexec/video.cfg) | `fps_max 0`, `fps_max_ui 240`, `r_fullscreen_gamma 2.06`, `engine_no_focus_sleep 0`, `r_player_visibility_mode 1`. |
-| [`autoexec/viewmodel.cfg`](autoexec/viewmodel.cfg) | Оптимальное положение рук (`fov 68`, `x 2.5`, `y 2.0`, `z -2.0`) под Source 2. |
-| [`autoexec/printMsg.cfg`](autoexec/printMsg.cfg) | Очищает старый лог и выводит в консоль компактную схему клавиш при старте. |
-| [`gamemodes/`](gamemodes) + [`knifeMenu.cfg`](knifeMenu.cfg) | Локальные режимы тренировок (`practice`, `competitive`, `kz`, `vanilla_kz`, `bhop`, `1v1`, `demo_viewer`) и меню ножей (`knife`). |
+| [`autoexec/viewmodel.cfg`](autoexec/viewmodel.cfg) | Optimal competitive viewmodel (`fov 68`, `x 2.5`, `y 2.0`, `z -2.0`) for Source 2. |
+| [`autoexec/printMsg.cfg`](autoexec/printMsg.cfg) | Clears startup log noise and prints a clean keybind cheat sheet in console. |
+| [`gamemodes/`](gamemodes) + [`knifeMenu.cfg`](knifeMenu.cfg) | Local practice configs (`practice`, `competitive`, `kz`, `vanilla_kz`, `bhop`, `1v1`, `demo_viewer`) and knife menu (`knife`). |
 
 ---
 
-## Прицел и HUD
+## Crosshair & HUD
 
 <div align="center">
-  <img src="assets/cs2_crosshair_hud.ru.svg" width="100%" alt="Настройки прицела, HUD и звука Crisp EQ"/>
+  <img src="assets/cs2_crosshair_hud.svg" width="100%" alt="Crosshair, HUD and Crisp EQ Audio Overview"/>
 </div>
 
 ```text
 crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_crosshairthickness 2; cl_crosshairgap 0; cl_crosshair_drawoutline 0; cl_crosshair_t 0; cl_crosshair_recoil 0; cl_crosshairalpha 255; cl_crosshaircolor_r 255; cl_crosshaircolor_g 0; cl_crosshaircolor_b 0; cl_crosshair_sniper_width 1; cl_sniper_show_inaccuracy 0; cl_ironsight_usecrosshaircolor 1; cl_ironsight_dot_scale 1; cl_crosshair_friendly_warning 0
 ```
 
-| Параметр | Значение | Назначение |
+| ConVar | Value | Purpose |
 | :--- | :---: | :--- |
-| `cl_crosshairstyle` | `4` | Статический крест (не расширяется при беге и стрельбе) |
-| `cl_crosshairsize` / `thickness` / `gap` | `2` / `2` / `0` | Компактная геометрия для светлых и тёмных карт |
-| `cl_crosshairdot` | `1` | Центральная точка для точных выстрелов на дальней дистанции |
-| `cl_crosshair_recoil` | `0` | Прицел остаётся строго в центре экрана без следования за отдачей |
-| `cl_sniper_show_inaccuracy` | `0` | Чёткие тонкие риски в зуме AWP / Scout без размытия |
-| `cl_ironsight_dot_scale` | `1` | Фиксирует точку прицеливания в коллиматоре AUG / SG 553 |
-| `cl_crosshair_friendly_warning` | `0` | Отключает предупреждающий индикатор при наведении на тиммейта |
+| `cl_crosshairstyle` | `4` | Static cross (stays fixed while moving and shooting) |
+| `cl_crosshairsize` / `thickness` / `gap` | `2` / `2` / `0` | Compact proportions readable on bright and dark maps |
+| `cl_crosshairdot` | `1` | Center dot for precise long-range headshots |
+| `cl_crosshair_recoil` | `0` | Keeps crosshair locked at screen center instead of following recoil |
+| `cl_sniper_show_inaccuracy` | `0` | Crisp thin AWP / Scout scope lines without blur |
+| `cl_ironsight_dot_scale` | `1` | Clean colored sight dot inside AUG / SG 553 scopes |
+| `cl_crosshair_friendly_warning` | `0` | Disables distracting friendly-fire warning indicator |
 
 ---
 
-## Клавиши и бинды
+## Keybinds
 
-### Боевая раскладка, гранаты и движение
+### Combat, Utility & Movement
 
-| Клавиша | Команда / Алиас | Действие |
+| Key | Command / Alias | Action |
 | :--- | :--- | :--- |
-| <kbd>Left Shift</kbd> | `+duck` | Присесть (снимает нагрузку с мизинца при длительной игре) |
-| <kbd>Left Ctrl</kbd> | `+sprint` | Тихий шаг (Walk) |
-| <kbd>Space</kbd> | `+jump` | Прыжок (колёсико `MWHEELUP` / `MWHEELDOWN` переключает оружие) |
-| <kbd>C</kbd> | `+bomb-drop` | Мгновенный сброс C4 без доставания в руки |
-| <kbd>X</kbd> | `slot12` | Мед-шприц (Healthshot) |
-| <kbd>Space</kbd> + <kbd>K</kbd> | `-attack` | Стабильный Jumpthrow по схеме `sh1ro` |
-| <kbd>Z</kbd> / <kbd>V</kbd> / <kbd>6</kbd> / <kbd>7</kbd> | `Smoke` / `HE` / `Molly` / `Decoy` | Прямой выбор нужной гранаты (с автопокупкой для `6` и `7`) |
-| <kbd>H</kbd> | `switchhands` | Смена ведущей руки (левая / правая) |
-| <kbd>MOUSE4</kbd> / <kbd>MOUSE5</kbd> | `Radar Zoom` / `voiceToggle` | Зум радара `0.35 ↔ 0.70` / переключение голосового чата |
-| <kbd>Left Alt</kbd> | `+voicerecord` | Голосовой чат (Push-to-Talk) |
+| <kbd>Left Shift</kbd> | `+duck` | Crouch (ergonomic inversion reducing pinky strain) |
+| <kbd>Left Ctrl</kbd> | `+sprint` | Slow Walk |
+| <kbd>Space</kbd> | `+jump` | Jump (`MWHEELUP` / `MWHEELDOWN` switch weapons) |
+| <kbd>C</kbd> | `+bomb-drop` | Instant C4 drop without holding the bomb |
+| <kbd>X</kbd> | `slot12` | Healthshot |
+| <kbd>Space</kbd> + <kbd>K</kbd> | `-attack` | Consistent Jumpthrow (`sh1ro` scheme) |
+| <kbd>Z</kbd> / <kbd>V</kbd> / <kbd>6</kbd> / <kbd>7</kbd> | `Smoke` / `HE` / `Molly` / `Decoy` | Direct grenade slots (auto-buy enabled on `6` and `7`) |
+| <kbd>H</kbd> | `switchhands` | Toggle left / right weapon hand |
+| <kbd>MOUSE4</kbd> / <kbd>MOUSE5</kbd> | `Radar Zoom` / `voiceToggle` | Radar zoom (`0.35 ↔ 0.70`) / toggle team voice |
+| <kbd>Left Alt</kbd> | `+voicerecord` | Push-to-Talk voice chat |
 
-### Закупка, звук, телеметрия и сервис
+### Buy Binds, Audio, Telemetry & Utility
 
-| Клавиша | Команда / Алиас | Действие |
+| Key | Command / Alias | Action |
 | :--- | :--- | :--- |
-| <kbd>J</kbd> / <kbd>U</kbd> | `buyVest` / `buyVestHelm` | Бронежилет / броня + шлем |
-| <kbd>;</kbd> <kbd>L</kbd> <kbd>'</kbd> <kbd>I</kbd> <kbd>O</kbd> | `buyRifle0–4` | Быстрая покупка винтовок из Loadout |
-| <kbd>P</kbd> <kbd>,</kbd> <kbd>/</kbd> <kbd>.</kbd> | `buyPistol` / `buyMidTier` | Покупка пистолетов, ПП и дробовиков |
-| <kbd>F3</kbd> / <kbd>F4</kbd> / <kbd>Backspace</kbd> | `autobuy` / `rebuy` / `refundAll` | Автозакуп / повтор закупа / возврат покупок во фризтайме |
-| <kbd>=</kbd> / <kbd>-</kbd> (<kbd>Num +/-</kbd>) | `volumeUp` / `volumeDown` | Тихий 21-ступенчатый микшер громкости (`±5%` по квадратичной шкале) |
-| <kbd>End</kbd> / <kbd>Home</kbd> | `mute_toggle` / `clear` | Полный мут с возвратом уровня / очистка консоли |
-| <kbd>Delete</kbd> / <kbd>F5</kbd> | `ignorerad` / `clutch_mode_toggle` | Заглушить радио / мут команды в клатче до конца раунда |
-| <kbd>F8</kbd> / <kbd>F9</kbd> | `cl_drawhud` / `net_connections_stats` | Скрыть HUD / сводка маршрутов SDR |
-| <kbd>[</kbd> / <kbd>]</kbd> | `debug-hud` / `debug-console` | Телеметрия FPS & Loss / сетевая диагностика в консоль |
-| <kbd>F10</kbd> / <kbd>N</kbd> | `tt` / `toggleNoclip` | Чат-реплики / полёт `noclip` (`sv_cheats 1`) |
+| <kbd>J</kbd> / <kbd>U</kbd> | `buyVest` / `buyVestHelm` | Kevlar / Kevlar + Helmet |
+| <kbd>;</kbd> <kbd>L</kbd> <kbd>'</kbd> <kbd>I</kbd> <kbd>O</kbd> | `buyRifle0–4` | Quick rifle purchase from Loadout slots |
+| <kbd>P</kbd> <kbd>,</kbd> <kbd>/</kbd> <kbd>.</kbd> | `buyPistol` / `buyMidTier` | Pistols, SMGs, and shotguns |
+| <kbd>F3</kbd> / <kbd>F4</kbd> / <kbd>Backspace</kbd> | `autobuy` / `rebuy` / `refundAll` | Autobuy / rebuy / refund all round purchases |
+| <kbd>=</kbd> / <kbd>-</kbd> (<kbd>Num +/-</kbd>) | `volumeUp` / `volumeDown` | Silent 21-step quadratic volume mixer (`±5%`) |
+| <kbd>End</kbd> / <kbd>Home</kbd> | `mute_toggle` / `clear` | Mute with volume restore / clear console |
+| <kbd>Delete</kbd> / <kbd>F5</kbd> | `ignorerad` / `clutch_mode_toggle` | Ignore radio / clutch mute until round end |
+| <kbd>F8</kbd> / <kbd>F9</kbd> | `cl_drawhud` / `net_connections_stats` | Hide HUD / SDR routing summary |
+| <kbd>[</kbd> / <kbd>]</kbd> | `debug-hud` / `debug-console` | FPS & Loss telemetry / console network summary |
+| <kbd>F10</kbd> / <kbd>N</kbd> | `tt` / `toggleNoclip` | Coach chat lines / `noclip` flight (`sv_cheats 1`) |
 
 ---
 
-## Настройки звука
+## Audio Settings
 
-Модуль [`autoexec/audio.cfg`](autoexec/audio.cfg) настроен на чистое позиционирование шагов и гранат без лишнего фонового шума:
+[`autoexec/audio.cfg`](autoexec/audio.cfg) is tuned for clear footstep and utility positioning without distracting background audio:
 
-- **Пресет и сцена:** `snd_headphone_eq 1` (**Crisp EQ**), принудительное стерео (`snd_surround_speakers 0`) и отключённая коррекция перспективы (`snd_steamaudio_enable_perspective_correction false`).
-- **Микрофон без задержки:** `voice_always_sample_mic 1` исключает срезание первого слога при нажатии Push-to-Talk.
-- **Тишина в раунде:** вся музыка меню, MVP, старта и конца раунда выставлена в `0.00`, оставлен только 10-секундный таймер бомбы (`snd_tensecondwarning_volume 0.0144` — `12%` громкости).
-- **Квадратичный микшер:** клавиши <kbd>=</kbd> / <kbd>-</kbd> (и <kbd>Numpad +</kbd> / <kbd>-</kbd>) плавно меняют громкость с шагом `5%`, а <kbd>End</kbd> мгновенно отключает и возвращает предыдущий уровень.
+- **EQ & Soundstage:** Uses `snd_headphone_eq 1` (**Crisp EQ**), forced stereo (`snd_surround_speakers 0`), and disabled perspective correction (`snd_steamaudio_enable_perspective_correction false`).
+- **Instant Mic Sampling:** `voice_always_sample_mic 1` prevents clipping the first syllable on Push-to-Talk.
+- **Zero Distracting Music:** All menu, MVP, round-start, and round-end music channels are set to `0.00`, keeping only the 10-second bomb warning (`snd_tensecondwarning_volume 0.0144` — `12%` volume).
+- **Quadratic Volume Mixer:** <kbd>=</kbd> / <kbd>-</kbd> (and <kbd>Numpad +</kbd> / <kbd>-</kbd>) adjust volume smoothly in `5%` perceptual steps, while <kbd>End</kbd> mutes and restores your active level.
 
 ---
 
-## Режимы тренировки
+## Training Modes
 
-Откройте консоль <kbd>~</kbd> (<kbd>Ё</kbd>) на локальном сервере и введите нужный алиас из [`gamemodes/`](gamemodes):
+Open the console (<kbd>~</kbd>) on a local server and enter any shortcut from [`gamemodes/`](gamemodes):
 
-| Команда | Файл | Описание |
+| Command | File | Description |
 | :--- | :--- | :--- |
-| `prac` | [`gamemodes/practice.cfg`](gamemodes/practice.cfg) | Сервер для раскидок: бесконечные гранаты, траектории, `sv_cheats 1` |
-| `warmup` | [`gamemodes/competitive.cfg`](gamemodes/competitive.cfg) / `fast` | Быстрый рестарт и разминка перед матчами |
-| `kz` / `lkz` | [`gamemodes/kz.cfg`](gamemodes/kz.cfg) / [`vanilla_kz.cfg`](gamemodes/vanilla_kz.cfg) | Тренировка прыжков и стрейфов (Kreedz / Vanilla KZ) |
-| `bhop` | [`gamemodes/bhop.cfg`](gamemodes/bhop.cfg) | Тренировка распрыжки (Bunnyhop) |
-| `vv` | [`gamemodes/1v1.cfg`](gamemodes/1v1.cfg) | Настройка дуэльной карты 1v1 |
-| `uidemo` | [`gamemodes/demo_viewer.cfg`](gamemodes/demo_viewer.cfg) | Удобный режим разбора демо-записей |
-| `knife` | [`knifeMenu.cfg`](knifeMenu.cfg) | Меню выдачи ножей в тренировке (`sv_cheats 1`) |
+| `prac` | [`gamemodes/practice.cfg`](gamemodes/practice.cfg) | Utility practice server: infinite grenades, trajectories, `sv_cheats 1` |
+| `warmup` | [`gamemodes/competitive.cfg`](gamemodes/competitive.cfg) / `fast` | Fast round restart and pre-match warmup |
+| `kz` / `lkz` | [`gamemodes/kz.cfg`](gamemodes/kz.cfg) / [`vanilla_kz.cfg`](gamemodes/vanilla_kz.cfg) | Movement and strafing practice (Kreedz / Vanilla KZ) |
+| `bhop` | [`gamemodes/bhop.cfg`](gamemodes/bhop.cfg) | Bunnyhop movement practice |
+| `vv` | [`gamemodes/1v1.cfg`](gamemodes/1v1.cfg) | 1v1 duel server configuration |
+| `uidemo` | [`gamemodes/demo_viewer.cfg`](gamemodes/demo_viewer.cfg) | Clean demo playback and review configuration |
+| `knife` | [`knifeMenu.cfg`](knifeMenu.cfg) | Practice knife spawn menu (`sv_cheats 1`) |
 
 ---
 
-## Бенчмарки
+## Benchmarks
 
 <details>
-<summary><b>Тестовый замер FPS (1920×1440: 1122.2 Avg / 425.0 P1), рекомендованные ограничения и стек Windows / BIOS</b></summary>
+<summary><b>FPS Benchmark Record (1920×1440: 1122.2 Avg / 425.0 P1), What to Keep Off, and Windows / BIOS Stack</b></summary>
 
 <br/>
 
 <div align="center">
-  <img src="assets/cs2_vprof_1122fps.png" width="90%" alt="Замер CS2 VProf: 1122.2 Avg FPS и 425.0 P1"/>
+  <img src="assets/cs2_vprof_1122fps.png" width="90%" alt="CS2 VProf Benchmark: 1122.2 Avg FPS and 425.0 P1"/>
 </div>
 
 <br/>
 
-Замер выполнен на **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 64 GB DDR5 6000 MHz** (карта `fpsheaven` / `BY ANGEL`, 120 секунд, 134 285 кадров):
+Tested on **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 64 GB DDR5 6000 MHz** (`fpsheaven` / `BY ANGEL`, 120s, 134,285 frames):
 
-| Этап настройки | Средний FPS (`Avg`) | 1% Low (`P1`) | `FrameTotal` (`Avg / P99`) |
+| Stage | Avg FPS | 1% Low (`P1`) | `FrameTotal` (`Avg / P99`) |
 | :--- | :---: | :---: | :---: |
-| До оптимизации (Окно без рамки + Reflex Boost) | `1018.3` | `394.2` | `0.98 / 2.54 мс` |
-| Полный экран + Reflex Выкл + движок CS2 | `1096.0` | `389.5` | `0.91 / 2.57 мс` |
-| **Финал: профиль NVIDIA + анизотропка от игры** | **`1122.2`** | **`425.0`** | **`0.89 / 2.35 мс`** |
+| Baseline (Borderless + Reflex Boost) | `1018.3` | `394.2` | `0.98 / 2.54 ms` |
+| Exclusive Fullscreen + Reflex Off + Engine Tune | `1096.0` | `389.5` | `0.91 / 2.57 ms` |
+| **Final: NVIDIA Profile + App-Controlled AF** | **`1122.2`** | **`425.0`** | **`0.89 / 2.35 ms`** |
 
-### Что не рекомендуется включать при высоком FPS
-1. **NVIDIA Reflex (`r_low_latency 2`):** при 1000+ FPS добавляет `LowLatencySleep` (до `0.60 мс` на кадр) — держите `r_low_latency 0`.
-2. **`engine_low_latency_sleep_after_client_tick true`:** оставляйте `false`.
-3. **Полноэкранный в окне (`nowindowborder 1`):** используйте чистый полный экран (`nowindowborder 0`, `+77.7 FPS` в тесте).
-4. **Принудительные `16x AF` и `Quality` в драйвере:** ставьте `High performance (20)` + `Управление от приложения (0)`.
-5. **VSync и глобальный G-SYNC:** отключить (`Force Off`, `fps_max 0`).
+### Settings to Keep Disabled at High FPS
+1. **NVIDIA Reflex (`r_low_latency 2`):** Inserts `LowLatencySleep` (up to `0.60 ms`/frame) at 1000+ FPS — keep `r_low_latency 0`.
+2. **`engine_low_latency_sleep_after_client_tick true`:** Keep `false`.
+3. **Borderless Windowed (`nowindowborder 1`):** Use Exclusive Fullscreen (`nowindowborder 0`, `+77.7 FPS` in testing).
+4. **Forced `16x AF` / `Quality` in Driver:** Keep `High performance (20)` + `Application-controlled (0)`.
+5. **VSync & Global G-SYNC:** Force Off (`fps_max 0`).
 
-### Сопутствующий стек Vektor010 (Windows, GPU и BIOS)
-- **[Win11 Gaming & Latency Optimizer](https://github.com/Vektor010/windows-11-gaming-optimizer)** — MSI-прерывания PCIe/GPU, `MMCSS Games`, отключение энергосбережения USB/NVMe, очистка служб и `NV-Global-Gaming.nip`.
-- **BIOS / ОЗУ / PBO:** MSI MPG X870E EDGE TI WIFI (`1.A93`), FMax `5650 MHz`, PBO CO (`-12/-4/-14/-7/-13/-13/-18/-16`), 64 GB DDR5 `6000 MT/s` 1:1 (`MCLK=UCLK=3000`, `FCLK=2000`), `CL28-36-36-40-76 1T`, `GDM Off`, `Power Down Off`, `tRFC 360`, `tREFI 65535`, `Nitro 1/2/1`.
+### Companion Vektor010 Stack (Windows, GPU & BIOS)
+- **[Win11 Gaming & Latency Optimizer](https://github.com/Vektor010/windows-11-gaming-optimizer)** — PCIe/GPU MSI mode, `MMCSS Games`, USB/NVMe anti-sleep, service cleanup, and `NV-Global-Gaming.nip`.
+- **BIOS / RAM / PBO:** MSI MPG X870E EDGE TI WIFI (`1.A93`), FMax `5650 MHz`, PBO CO (`-12/-4/-14/-7/-13/-13/-18/-16`), 64 GB DDR5 `6000 MT/s` 1:1 (`MCLK=UCLK=3000`, `FCLK=2000`), `CL28-36-36-40-76 1T`, `GDM Off`, `Power Down Off`, `tRFC 360`, `tREFI 65535`, `Nitro 1/2/1`.
 
 <div align="center">
-  <img src="assets/bios_ram_pbo_timings.png" width="90%" alt="Тайминги ОЗУ и настройки PBO (ZenTimings + Ryzen SDT)"/>
+  <img src="assets/bios_ram_pbo_timings.png" width="90%" alt="RAM and PBO Timings (ZenTimings + Ryzen SDT)"/>
 </div>
 
 </details>
@@ -226,27 +228,31 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 
 ## FAQ
 
-- **Слетит ли мой текущий конфиг или привязки клавиш?**  
-  Перед загрузкой вызывается `unbindall`, чтобы исключить конфликты со старыми биндами из CS:GO. Если хотите сохранить свои настройки, сделайте копию вашей папки `cfg` перед распаковкой.
-- **Работает ли раскладка, если в Windows включён русский язык?**  
-  Да. Все бинды в [`autoexec/keybinds.cfg`](autoexec/keybinds.cfg) привязаны через аппаратные `scancode`, поэтому клавиши срабатывают одинаково на любой раскладке.
-- **Как поменять чувствительность мыши или прицел под себя?**  
-  Откройте [`autoexec/mouse_sensitivity.cfg`](autoexec/mouse_sensitivity.cfg) или [`autoexec/crosshair.cfg`](autoexec/crosshair.cfg) в любом текстовом редакторе, поменяйте значения и введите `ae` в консоли CS2.
-- **Безопасно ли использовать этот конфиг в Premier и на Faceit?**  
-  Да. Конфиг использует только стандартные команды движка Source 2 без сторонних программ и вмешательства в память игры. Команды тренировок (`knife`, `toggleNoclip`) работают только при `sv_cheats 1` на локальном сервере.
+- **Will this overwrite my existing keybinds?**  
+  Yes, `autoexec.cfg` runs `unbindall` before loading the 13 modules to avoid legacy CS:GO bind conflicts. Back up your existing `cfg` folder before extracting if needed.
+- **Do keybinds work if my OS keyboard layout is set to Russian or another language?**  
+  Yes. All binds in [`autoexec/keybinds.cfg`](autoexec/keybinds.cfg) use hardware `scancode` mapping, so layout switching never breaks controls.
+- **How do I adjust sensitivity or crosshair settings?**  
+  Edit [`autoexec/mouse_sensitivity.cfg`](autoexec/mouse_sensitivity.cfg) or [`autoexec/crosshair.cfg`](autoexec/crosshair.cfg) in any text editor, save, and type `ae` in the CS2 console.
+- **Is this safe for Premier and Faceit?**  
+  Yes. The pack uses only standard Source 2 console commands with no external software or memory modification. Practice-only commands (`knife`, `toggleNoclip`) require `sv_cheats 1` on local servers.
 
 ---
 
-## Telegram-сообщество
+## Telegram Community
 
-<div align="center">
-  <a href="https://t.me/nexcorepc" target="_blank"><img src="assets/btn_telegram.svg" alt="Telegram-сообщество NexCore PC" height="38"/></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.youtube.com/@Skylake159" target="_blank"><img src="assets/btn_youtube.svg" alt="YouTube @Skylake159" height="38"/></a>
-</div>
+### Community, Updates & Socials · NexCore PC / Vektor010
 
-<br/>
+> Subscribe to catch new utilities, configs, benchmarks, and updates:
 
-- **[Telegram-канал и сообщество NexCore PC](https://t.me/nexcorepc)** — обновления конфига под новые патчи CS2, твики Windows для снижения input lag, драйверы и помощь по настройке ПК.
-- **[YouTube-канал @Skylake159](https://www.youtube.com/@Skylake159)** — разборы задержки ввода, замеры производительности CS2 и настройка железа.
+[![Telegram](https://img.shields.io/badge/Telegram-@nexcorepc-080D18?style=for-the-badge&logo=telegram&logoColor=42DDF5&labelColor=475569)](https://t.me/nexcorepc)
+[![YouTube](https://img.shields.io/badge/YouTube-@Skylake159-080D18?style=for-the-badge&logo=youtube&logoColor=FF4D4D&labelColor=475569)](https://www.youtube.com/@Skylake159)
+[![Steam](https://img.shields.io/badge/Steam-159rus-080D18?style=for-the-badge&logo=steam&logoColor=A78BFA&labelColor=475569)](https://steamcommunity.com/id/159rus/)
+[![GitHub](https://img.shields.io/badge/GitHub-Vektor010-080D18?style=for-the-badge&logo=github&logoColor=42DDF5&labelColor=475569)](https://github.com/Vektor010)
+
+- **[NexCore PC Telegram Channel & Community](https://t.me/nexcorepc)** — config updates for new CS2 patches, Windows latency tweaks, GPU drivers, and PC optimization support.
+- **[YouTube @Skylake159](https://www.youtube.com/@Skylake159)** — input latency analysis, CS2 benchmarks, and hardware tuning.
+- **[Steam 159rus](https://steamcommunity.com/id/159rus/)** — active CS2 Premier & Faceit games.
 
 <div align="center">
   <sub>Vektor010 · NexCore PC Ecosystem · 2026</sub>

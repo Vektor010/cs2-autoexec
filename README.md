@@ -12,8 +12,8 @@
 [![Русский](https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-42DDF5?style=for-the-badge&labelColor=080D18)](README.md)
 [![English](https://img.shields.io/badge/Language-English-A78BFA?style=for-the-badge&labelColor=080D18)](README_EN.md)
 [![Release](https://img.shields.io/github/v/release/Vektor010/cs2-autoexec?style=for-the-badge&color=43D9A3&labelColor=080D18)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
-[![CS2](https://img.shields.io/badge/CS2-Source_2_Sub--Tick-EA580C?style=for-the-badge&labelColor=080D18)](#-возможности)
-[![License](https://img.shields.io/badge/License-MIT-568CFF?style=for-the-badge&labelColor=080D18)](#-архитектура-конфига)
+[![CS2](https://img.shields.io/badge/CS2-Source_2_Sub--Tick-EA580C?style=for-the-badge&labelColor=080D18)](#возможности)
+[![License](https://img.shields.io/badge/License-MIT-568CFF?style=for-the-badge&labelColor=080D18)](#архитектура-конфига)
 
 <br/>
 

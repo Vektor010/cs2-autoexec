@@ -1,0 +1,73 @@
+<svg width="920" height="240" viewBox="0 0 920 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="920" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080D18"/>
+      <stop offset="55%" stop-color="#0E1729"/>
+      <stop offset="100%" stop-color="#131F36"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#42DDF5"/>
+      <stop offset="50%" stop-color="#568CFF"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 120) rotate(90) scale(130 180)">
+      <stop offset="0%" stop-color="#42DDF5" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#42DDF5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 200) rotate(90) scale(100 180)">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="920" height="240" rx="16" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect width="920" height="240" rx="16" fill="url(#glowCyan)"/>
+  <rect width="920" height="240" rx="16" fill="url(#glowOrange)"/>
+  <rect x="0" y="0" width="920" height="3" rx="1.5" fill="url(#accentBar)"/>
+
+  <!-- Subtle tactical grid -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.55">
+    <line x1="0" y1="60" x2="920" y2="60"/>
+    <line x1="0" y1="120" x2="920" y2="120"/>
+    <line x1="0" y1="180" x2="920" y2="180"/>
+    <line x1="230" y1="0" x2="230" y2="240"/>
+    <line x1="460" y1="0" x2="460" y2="240"/>
+    <line x1="690" y1="0" x2="690" y2="240"/>
+  </g>
+
+  <!-- Left Content -->
+  <rect x="36" y="34" width="214" height="24" rx="6" fill="#17243A" stroke="#42DDF5" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="50" cy="46" r="4" fill="#43D9A3"/>
+  <text x="62" y="50" fill="#42DDF5" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">VEKTOR010 · CS2 SOURCE 2</text>
+
+  <text x="36" y="102" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.5">CS2 Competitive Autoexec</text>
+  <text x="36" y="132" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="500">Модульный турнирный конфиг · Sub-Tick точность · Чистый звук шагов · 0 конфликтов</text>
+
+  <!-- Spec pills -->
+  <g transform="translate(36, 160)">
+    <rect x="0" y="0" width="128" height="32" rx="8" fill="#17243A" stroke="#1E293B" stroke-width="1"/>
+    <text x="14" y="20" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">13 модулей</text>
+
+    <rect x="140" y="0" width="150" height="32" rx="8" fill="#17243A" stroke="#1E293B" stroke-width="1"/>
+    <text x="154" y="20" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">7 режимов тренировок</text>
+
+    <rect x="302" y="0" width="142" height="32" rx="8" fill="#17243A" stroke="#1E293B" stroke-width="1"/>
+    <text x="316" y="20" fill="#43D9A3" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">Scancode RU / EN</text>
+
+    <rect x="456" y="0" width="126" height="32" rx="8" fill="#17243A" stroke="#EA580C" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="470" y="20" fill="#FB923C" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">Premier &amp; Faceit</text>
+  </g>
+
+  <!-- Right CS2 Crosshair & Telemetry Emblem -->
+  <g transform="translate(765, 120)">
+    <circle cx="0" cy="0" r="72" fill="#0B1220" stroke="#1E293B" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="56" stroke="#42DDF5" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 4"/>
+    <circle cx="0" cy="0" r="36" stroke="#568CFF" stroke-opacity="0.3" stroke-width="1"/>
+    <rect x="-2" y="-22" width="4" height="14" rx="1" fill="#EF4444"/>
+    <rect x="-2" y="8" width="4" height="14" rx="1" fill="#EF4444"/>
+    <rect x="-22" y="-2" width="14" height="4" rx="1" fill="#EF4444"/>
+    <rect x="8" y="-2" width="14" height="4" rx="1" fill="#EF4444"/>
+    <rect x="-2" y="-2" width="4" height="4" rx="1" fill="#FCA5A5"/>
+    <text x="0" y="92" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">STYLE 4 · 2/2/0 · DOT 1</text>
+  </g>
+</svg>

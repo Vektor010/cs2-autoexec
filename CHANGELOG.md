@@ -2,6 +2,13 @@
 
 All notable changes to **CS2 Competitive Autoexec 2026** are documented in this file.
 
+## [1.5.1] - 2026-12-26
+
+### Fixed
+- **Installer (`Install-Autoexec.ps1`):**
+  - Fixed PowerShell 5.1 `Copy-Item` folder-nesting bug when `autoexec\` or `gamemodes\` already exist in `cfg\`.
+  - Added fallback drive scanning across all fixed drives (`SteamLibrary\`, `Steam\`, `Games\SteamLibrary\`) and forward-slash normalization for `SteamPath` / `libraryfolders.vdf`.
+
 ## [1.5.0] - 2026-12-26
 
 ### Added

@@ -26,9 +26,18 @@ function Get-SteamInstallPath {
     foreach ($regPath in @('HKCU:\Software\Valve\Steam', 'HKLM:\SOFTWARE\WOW6432Node\Valve\Steam', 'HKLM:\SOFTWARE\Valve\Steam')) {
         if (Test-Path $regPath) {
             $props = Get-ItemProperty $regPath -ErrorAction SilentlyContinue
-            if ($props.SteamPath -and (Test-Path $props.SteamPath)) { return $props.SteamPath }
-            if ($props.InstallPath -and (Test-Path $props.InstallPath)) { return $props.InstallPath }
+            if ($props.SteamPath) {
+                $p = $props.SteamPath -replace '/', '\'
+                if (Test-Path $p) { return $p }
+            }
+            if ($props.InstallPath) {
+                $p = $props.InstallPath -replace '/', '\'
+                if (Test-Path $p) { return $p }
+            }
         }
+    }
+    foreach ($fallback in @("${env:ProgramFiles(x86)}\Steam", "$env:ProgramFiles\Steam")) {
+        if ($fallback -and (Test-Path $fallback)) { return $fallback }
     }
     return $null
 }
@@ -43,10 +52,17 @@ function Find-CS2CfgPath {
         if (Test-Path $vdf) {
             $raw = Get-Content $vdf -Raw -Encoding UTF8
             foreach ($m in [regex]::Matches($raw, '"path"\s+"([^"]+)"')) {
-                $libPath = $m.Groups[1].Value -replace '\\\\', '\'
+                $libPath = ($m.Groups[1].Value -replace '\\\\', '\') -replace '/', '\'
                 $candidates.Add((Join-Path $libPath $relCfg))
             }
         }
+    }
+    # Fallback: check common library roots on all fixed drives
+    foreach ($drv in ([System.IO.DriveInfo]::GetDrives() | Where-Object { $_.DriveType -eq 'Fixed' -and $_.IsReady })) {
+        $r = $drv.RootDirectory.FullName
+        $candidates.Add((Join-Path $r "SteamLibrary\$relCfg"))
+        $candidates.Add((Join-Path $r "Steam\$relCfg"))
+        $candidates.Add((Join-Path $r "Games\SteamLibrary\$relCfg"))
     }
     foreach ($c in ($candidates | Select-Object -Unique)) {
         if (Test-Path $c) { return $c }
@@ -210,12 +226,15 @@ if ($backup) {
     Write-Host ("  [BACKUP] Saved existing cfg to: $backup") -ForegroundColor DarkGray
 }
 
-# --- 2. Copy config files ---
+# --- 2. Copy config files (copy into $cfgDir so existing folders are updated, never nested) ---
 if (-not $DryRun) {
     Copy-Item (Join-Path $srcRoot 'autoexec.cfg') (Join-Path $cfgDir 'autoexec.cfg') -Force
     Copy-Item (Join-Path $srcRoot 'knifeMenu.cfg') (Join-Path $cfgDir 'knifeMenu.cfg') -Force
-    Copy-Item (Join-Path $srcRoot 'autoexec') (Join-Path $cfgDir 'autoexec') -Recurse -Force
-    Copy-Item (Join-Path $srcRoot 'gamemodes') (Join-Path $cfgDir 'gamemodes') -Recurse -Force
+    foreach ($sub in @('autoexec', 'gamemodes')) {
+        $dstSub = Join-Path $cfgDir $sub
+        New-Item -ItemType Directory -Force -Path $dstSub | Out-Null
+        Copy-Item (Join-Path $srcRoot "$sub\*") $dstSub -Recurse -Force
+    }
 }
 
 # --- 3. Apply crosshair preset & DPI sensitivity ---

@@ -37,9 +37,9 @@
 ## Quick Installation
 
 ### Option A — 1-Click Installer (Recommended for Beginners)
-1. Go to **[Releases (v1.5.0)](https://github.com/Vektor010/cs2-autoexec/releases/latest)** and download your preferred archive:
-   - **`autoexec-en-v1.5.0.zip`** — English comments & console cheat sheet
-   - **`autoexec-ru-v1.5.0.zip`** — Russian comments & console cheat sheet (`ru/`)
+1. Go to **[Releases (v1.5.1)](https://github.com/Vektor010/cs2-autoexec/releases/latest)** and download your preferred archive:
+   - **`autoexec-en-v1.5.1.zip`** — English comments & console cheat sheet
+   - **`autoexec-ru-v1.5.1.zip`** — Russian comments & console cheat sheet (`ru/`)
 2. Extract anywhere and run **[`Install-Autoexec.bat`](Install-Autoexec.bat)**:
    - Automatically finds your CS2 `cfg\` folder via Steam `libraryfolders.vdf`.
    - Backs up your existing `cfg` files into `backup_autoexec_<timestamp>\`.

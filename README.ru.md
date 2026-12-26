@@ -12,34 +12,25 @@
 [![Русский](https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-42DDF5?style=for-the-badge&labelColor=080D18)](README.ru.md)
 [![English](https://img.shields.io/badge/Language-English-A78BFA?style=for-the-badge&labelColor=080D18)](README.md)
 [![Release](https://img.shields.io/github/v/release/Vektor010/cs2-autoexec?style=for-the-badge&color=43D9A3&labelColor=080D18)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
-[![CS2](https://img.shields.io/badge/CS2-Source_2_Sub--Tick-EA580C?style=for-the-badge&labelColor=080D18)](#возможности)
+[![CS2](https://img.shields.io/badge/CS2-Source_2_Sub--Tick-568CFF?style=for-the-badge&labelColor=080D18)](#быстрая-установка)
 [![License: MIT](https://img.shields.io/badge/License-MIT-568CFF?style=for-the-badge&labelColor=080D18)](LICENSE)
-
-<br/>
-
-[![Скачать](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-autoexec.zip_(v1.3.1)-080D18?style=for-the-badge&logo=github&logoColor=43D9A3)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
-[![Telegram](https://img.shields.io/badge/Telegram-%40nexcorepc-080D18?style=for-the-badge&logo=telegram&logoColor=42DDF5)](https://t.me/nexcorepc/)
-[![Star](https://img.shields.io/badge/%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-Star_%D0%BD%D0%B0_GitHub-080D18?style=for-the-badge&logo=github&logoColor=F59E0B)](https://github.com/Vektor010/cs2-autoexec/stargazers)
-
-<br/><br/>
-
-[Быстрая установка](#быстрая-установка) &nbsp;·&nbsp;
-[Возможности](#возможности) &nbsp;·&nbsp;
-[Архитектура конфига](#архитектура-конфига) &nbsp;·&nbsp;
-[Прицел и HUD](#прицел-и-hud) &nbsp;·&nbsp;
-[Клавиши и бинды](#клавиши-и-бинды) &nbsp;·&nbsp;
-[Настройки звука](#настройки-звука) &nbsp;·&nbsp;
-[Режимы тренировки](#режимы-тренировки) &nbsp;·&nbsp;
-[Бенчмарки](#бенчмарки) &nbsp;·&nbsp;
-[FAQ](#faq) &nbsp;·&nbsp;
-[Telegram-сообщество](#telegram-сообщество)
 
 </div>
 
 ---
 
-> [!TIP]
-> **Установка без ручной настройки:** все 13 модулей работают «из коробки» на любой раскладке клавиатуры (`RU` / `EN`) через аппаратные `scancode`. Каждый файл в папке `autoexec/` прокомментирован и при желании легко меняется под себя.
+## Оглавление
+
+1. [Быстрая установка](#быстрая-установка)
+2. [Возможности](#возможности)
+3. [Архитектура конфига](#архитектура-конфига)
+4. [Прицел и HUD](#прицел-и-hud)
+5. [Клавиши и бинды](#клавиши-и-бинды)
+6. [Настройки звука](#настройки-звука)
+7. [Режимы тренировки](#режимы-тренировки)
+8. [Бенчмарки](#бенчмарки)
+9. [FAQ](#faq)
+10. [Telegram-сообщество](#теги-поиска-topics)
 
 ---
 
@@ -236,14 +227,6 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
   Откройте [`autoexec/mouse_sensitivity.cfg`](autoexec/mouse_sensitivity.cfg) или [`autoexec/crosshair.cfg`](autoexec/crosshair.cfg) в любом текстовом редакторе, поменяйте значения и введите `ae` в консоли CS2.
 - **Безопасно ли использовать этот конфиг в Premier и на Faceit?**  
   Да. Конфиг использует только стандартные команды движка Source 2 без сторонних программ и вмешательства в память игры. Команды тренировок (`knife`, `toggleNoclip`) работают только при `sv_cheats 1` на локальном сервере.
-
----
-
-## Telegram-сообщество
-
-- **[Telegram-канал и сообщество NexCore PC](https://t.me/nexcorepc/)** — обновления конфига под новые патчи CS2, твики Windows для снижения input lag, драйверы и помощь по настройке ПК.
-- **[YouTube-канал @Skylake159](https://www.youtube.com/@Skylake159/videos)** — разборы задержки ввода, замеры производительности CS2 и настройка железа.
-- **[Steam 159rus](https://steamcommunity.com/id/159rus/)** — активные игры в CS2 Premier и Faceit.
 
 ---
 

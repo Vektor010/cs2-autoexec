@@ -9,37 +9,28 @@
 
 <br/>
 
-[![English](https://img.shields.io/badge/Language-English-A78BFA?style=for-the-badge&labelColor=080D18)](README.md)
-[![Русский](https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-42DDF5?style=for-the-badge&labelColor=080D18)](README.ru.md)
+[![English](https://img.shields.io/badge/Language-English-42DDF5?style=for-the-badge&labelColor=080D18)](README.md)
+[![Русский](https://img.shields.io/badge/Язык-Русский-A78BFA?style=for-the-badge&labelColor=080D18)](README.ru.md)
 [![Release](https://img.shields.io/github/v/release/Vektor010/cs2-autoexec?style=for-the-badge&color=43D9A3&labelColor=080D18)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
-[![CS2](https://img.shields.io/badge/CS2-Source_2_Sub--Tick-EA580C?style=for-the-badge&labelColor=080D18)](#features)
+[![CS2](https://img.shields.io/badge/CS2-Source_2_Sub--Tick-568CFF?style=for-the-badge&labelColor=080D18)](#quick-installation)
 [![License: MIT](https://img.shields.io/badge/License-MIT-568CFF?style=for-the-badge&labelColor=080D18)](LICENSE)
-
-<br/>
-
-[![Download](https://img.shields.io/badge/Download-autoexec.zip_(v1.3.1)-080D18?style=for-the-badge&logo=github&logoColor=43D9A3)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
-[![Telegram](https://img.shields.io/badge/Telegram-%40nexcorepc-080D18?style=for-the-badge&logo=telegram&logoColor=42DDF5)](https://t.me/nexcorepc/)
-[![Star](https://img.shields.io/badge/Star-On_GitHub-080D18?style=for-the-badge&logo=github&logoColor=F59E0B)](https://github.com/Vektor010/cs2-autoexec/stargazers)
-
-<br/><br/>
-
-[Quick Installation](#quick-installation) &nbsp;·&nbsp;
-[Features](#features) &nbsp;·&nbsp;
-[Configuration Architecture](#configuration-architecture) &nbsp;·&nbsp;
-[Crosshair & HUD](#crosshair--hud) &nbsp;·&nbsp;
-[Keybinds](#keybinds) &nbsp;·&nbsp;
-[Audio Settings](#audio-settings) &nbsp;·&nbsp;
-[Training Modes](#training-modes) &nbsp;·&nbsp;
-[Benchmarks](#benchmarks) &nbsp;·&nbsp;
-[FAQ](#faq) &nbsp;·&nbsp;
-[Telegram Community](#telegram-community)
 
 </div>
 
 ---
 
-> [!TIP]
-> **Ready out of the box:** all 13 modules load automatically without manual setup and use hardware `scancode` bindings so keyboard layout switching (`EN` / `RU` / `EU`) never breaks controls. Every file inside `autoexec/` is cleanly structured and easy to customize.
+## Contents
+
+1. [Quick Installation](#quick-installation)
+2. [Features](#features)
+3. [Configuration Architecture](#configuration-architecture)
+4. [Crosshair & HUD](#crosshair--hud)
+5. [Keybinds](#keybinds)
+6. [Audio Settings](#audio-settings)
+7. [Training Modes](#training-modes)
+8. [Benchmarks](#benchmarks)
+9. [FAQ](#faq)
+10. [Telegram Community](#search-tags-topics)
 
 ---
 
@@ -236,14 +227,6 @@ Tested on **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 6
   Edit [`autoexec/mouse_sensitivity.cfg`](autoexec/mouse_sensitivity.cfg) or [`autoexec/crosshair.cfg`](autoexec/crosshair.cfg) in any text editor, save, and type `ae` in the CS2 console.
 - **Is this safe for Premier and Faceit?**  
   Yes. The pack uses only standard Source 2 console commands with no external software or memory modification. Practice-only commands (`knife`, `toggleNoclip`) require `sv_cheats 1` on local servers.
-
----
-
-## Telegram Community
-
-- **[NexCore PC Telegram Channel & Community](https://t.me/nexcorepc/)** — config updates for new CS2 patches, Windows latency tweaks, GPU drivers, and PC optimization support.
-- **[YouTube @Skylake159](https://www.youtube.com/@Skylake159/videos)** — input latency analysis, CS2 benchmarks, and hardware tuning.
-- **[Steam 159rus](https://steamcommunity.com/id/159rus/)** — active CS2 Premier & Faceit games.
 
 ---
 

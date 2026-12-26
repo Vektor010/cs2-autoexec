@@ -92,6 +92,8 @@ function Backup-ExistingConfig {
         foreach ($item in $existing) {
             Copy-Item (Join-Path $CfgDir $item) (Join-Path $backupDir $item) -Recurse -Force
         }
+        # Keep only the 5 most recent backups
+        Get-ChildItem $backupRoot -Directory | Sort-Object Name -Descending | Select-Object -Skip 5 | Remove-Item -Recurse -Force -ErrorAction SilentlyContinue
     }
     return $backupDir
 }
@@ -167,7 +169,7 @@ function Update-CrosshairPreset {
         $content = [regex]::Replace($content, "(?m)^($k\s+)\S+", "`${1}$val")
     }
     if (-not $IsDryRun) {
-        [System.IO.File]::WriteAllText($CrosshairFile, $content, [System.Text.UTF8Encoding]::new($true))
+        [System.IO.File]::WriteAllText($CrosshairFile, $content, [System.Text.UTF8Encoding]::new($false))
     }
 }
 
@@ -177,7 +179,7 @@ function Set-SensitivityValue {
     $content = Get-Content $SensFile -Raw -Encoding UTF8
     $content = [regex]::Replace($content, '(?m)^(sensitivity\s+)"[^"]+"', "`${1}`"$Value`"")
     if (-not $IsDryRun) {
-        [System.IO.File]::WriteAllText($SensFile, $content, [System.Text.UTF8Encoding]::new($true))
+        [System.IO.File]::WriteAllText($SensFile, $content, [System.Text.UTF8Encoding]::new($false))
     }
     return $Value
 }

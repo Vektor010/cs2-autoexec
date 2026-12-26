@@ -17,9 +17,9 @@
 
 <br/>
 
-[![Download](https://img.shields.io/badge/Download-autoexec.zip_(v1.3.1)-080D18?style=for-the-badge&logo=github&logoColor=43D9A3&labelColor=475569)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
-[![Telegram](https://img.shields.io/badge/Telegram-@nexcorepc-080D18?style=for-the-badge&logo=telegram&logoColor=42DDF5&labelColor=475569)](https://t.me/nexcorepc)
-[![Star](https://img.shields.io/badge/Star-On_GitHub-080D18?style=for-the-badge&logo=github&logoColor=F59E0B&labelColor=475569)](https://github.com/Vektor010/cs2-autoexec/stargazers)
+[![Download](https://img.shields.io/badge/Download-autoexec.zip_(v1.3.1)-080D18?style=for-the-badge&logo=github&logoColor=43D9A3)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
+[![Telegram](https://img.shields.io/badge/Telegram-%40nexcorepc-080D18?style=for-the-badge&logo=telegram&logoColor=42DDF5)](https://t.me/nexcorepc/)
+[![Star](https://img.shields.io/badge/Star-On_GitHub-080D18?style=for-the-badge&logo=github&logoColor=F59E0B)](https://github.com/Vektor010/cs2-autoexec/stargazers)
 
 <br/><br/>
 
@@ -241,19 +241,26 @@ Tested on **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 6
 
 ## Telegram Community
 
-### Community, Updates & Socials · NexCore PC / Vektor010
-
-> Subscribe to catch new utilities, configs, benchmarks, and updates:
-
-[![Telegram](https://img.shields.io/badge/Telegram-@nexcorepc-080D18?style=for-the-badge&logo=telegram&logoColor=42DDF5&labelColor=475569)](https://t.me/nexcorepc)
-[![YouTube](https://img.shields.io/badge/YouTube-@Skylake159-080D18?style=for-the-badge&logo=youtube&logoColor=FF4D4D&labelColor=475569)](https://www.youtube.com/@Skylake159)
-[![Steam](https://img.shields.io/badge/Steam-159rus-080D18?style=for-the-badge&logo=steam&logoColor=A78BFA&labelColor=475569)](https://steamcommunity.com/id/159rus/)
-[![GitHub](https://img.shields.io/badge/GitHub-Vektor010-080D18?style=for-the-badge&logo=github&logoColor=42DDF5&labelColor=475569)](https://github.com/Vektor010)
-
-- **[NexCore PC Telegram Channel & Community](https://t.me/nexcorepc)** — config updates for new CS2 patches, Windows latency tweaks, GPU drivers, and PC optimization support.
-- **[YouTube @Skylake159](https://www.youtube.com/@Skylake159)** — input latency analysis, CS2 benchmarks, and hardware tuning.
+- **[NexCore PC Telegram Channel & Community](https://t.me/nexcorepc/)** — config updates for new CS2 patches, Windows latency tweaks, GPU drivers, and PC optimization support.
+- **[YouTube @Skylake159](https://www.youtube.com/@Skylake159/videos)** — input latency analysis, CS2 benchmarks, and hardware tuning.
 - **[Steam 159rus](https://steamcommunity.com/id/159rus/)** — active CS2 Premier & Faceit games.
 
+---
+
+## Search Tags (Topics)
+
+`cs2-autoexec` · `cs2-config` · `counter-strike-2` · `cs2-cfg-2026` · `subtick-config` · `zero-input-lag` · `crisp-eq` · `crosshair` · `faceit` · `premier` · `jumpthrow` · `keybinds` · `source-2` · `nexcorepc` · `vektor010`
+
+---
+
 <div align="center">
-  <sub>Vektor010 · NexCore PC Ecosystem · 2026</sub>
+
+[![Telegram](https://img.shields.io/badge/Telegram-%40nexcorepc-080D18?style=for-the-badge&logo=telegram&logoColor=42DDF5)](https://t.me/nexcorepc/)
+[![YouTube](https://img.shields.io/badge/YouTube-%40Skylake159-080D18?style=for-the-badge&logo=youtube&logoColor=FF2E93)](https://www.youtube.com/@Skylake159/videos)
+[![Steam](https://img.shields.io/badge/Steam-159rus-080D18?style=for-the-badge&logo=steam&logoColor=A78BFA)](https://steamcommunity.com/id/159rus/)
+[![GitHub](https://img.shields.io/badge/GitHub-Vektor010-080D18?style=for-the-badge&logo=github&logoColor=42DDF5)](https://github.com/Vektor010)
+
+**⭐ If this repository helped your setup — drop a [Star](https://github.com/Vektor010/cs2-autoexec/stargazers) and join our [Telegram](https://t.me/nexcorepc/) community!**  
+`Vektor010 · NexCore PC Ecosystem · 2026`
+
 </div>

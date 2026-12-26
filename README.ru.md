@@ -17,9 +17,9 @@
 
 <br/>
 
-[![Скачать](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-autoexec.zip_(v1.3.1)-080D18?style=for-the-badge&logo=github&logoColor=43D9A3&labelColor=475569)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
-[![Telegram](https://img.shields.io/badge/Telegram-@nexcorepc-080D18?style=for-the-badge&logo=telegram&logoColor=42DDF5&labelColor=475569)](https://t.me/nexcorepc)
-[![Star](https://img.shields.io/badge/%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-Star_%D0%BD%D0%B0_GitHub-080D18?style=for-the-badge&logo=github&logoColor=F59E0B&labelColor=475569)](https://github.com/Vektor010/cs2-autoexec/stargazers)
+[![Скачать](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-autoexec.zip_(v1.3.1)-080D18?style=for-the-badge&logo=github&logoColor=43D9A3)](https://github.com/Vektor010/cs2-autoexec/releases/latest)
+[![Telegram](https://img.shields.io/badge/Telegram-%40nexcorepc-080D18?style=for-the-badge&logo=telegram&logoColor=42DDF5)](https://t.me/nexcorepc/)
+[![Star](https://img.shields.io/badge/%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-Star_%D0%BD%D0%B0_GitHub-080D18?style=for-the-badge&logo=github&logoColor=F59E0B)](https://github.com/Vektor010/cs2-autoexec/stargazers)
 
 <br/><br/>
 
@@ -241,19 +241,26 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 
 ## Telegram-сообщество
 
-### Сообщество, обновления и соцсети · NexCore PC / Vektor010
-
-> Подписывайтесь, чтобы не пропустить новые утилиты, конфиги, бенчмарки и обновления:
-
-[![Telegram](https://img.shields.io/badge/Telegram-@nexcorepc-080D18?style=for-the-badge&logo=telegram&logoColor=42DDF5&labelColor=475569)](https://t.me/nexcorepc)
-[![YouTube](https://img.shields.io/badge/YouTube-@Skylake159-080D18?style=for-the-badge&logo=youtube&logoColor=FF4D4D&labelColor=475569)](https://www.youtube.com/@Skylake159)
-[![Steam](https://img.shields.io/badge/Steam-159rus-080D18?style=for-the-badge&logo=steam&logoColor=A78BFA&labelColor=475569)](https://steamcommunity.com/id/159rus/)
-[![GitHub](https://img.shields.io/badge/GitHub-Vektor010-080D18?style=for-the-badge&logo=github&logoColor=42DDF5&labelColor=475569)](https://github.com/Vektor010)
-
-- **[Telegram-канал и сообщество NexCore PC](https://t.me/nexcorepc)** — обновления конфига под новые патчи CS2, твики Windows для снижения input lag, драйверы и помощь по настройке ПК.
-- **[YouTube-канал @Skylake159](https://www.youtube.com/@Skylake159)** — разборы задержки ввода, замеры производительности CS2 и настройка железа.
+- **[Telegram-канал и сообщество NexCore PC](https://t.me/nexcorepc/)** — обновления конфига под новые патчи CS2, твики Windows для снижения input lag, драйверы и помощь по настройке ПК.
+- **[YouTube-канал @Skylake159](https://www.youtube.com/@Skylake159/videos)** — разборы задержки ввода, замеры производительности CS2 и настройка железа.
 - **[Steam 159rus](https://steamcommunity.com/id/159rus/)** — активные игры в CS2 Premier и Faceit.
 
+---
+
+## Теги поиска (Topics)
+
+`cs2-autoexec` · `cs2-config` · `counter-strike-2` · `cs2-cfg-2026` · `subtick-config` · `zero-input-lag` · `crisp-eq` · `crosshair` · `faceit` · `premier` · `jumpthrow` · `keybinds` · `source-2` · `nexcorepc` · `vektor010`
+
+---
+
 <div align="center">
-  <sub>Vektor010 · NexCore PC Ecosystem · 2026</sub>
+
+[![Telegram](https://img.shields.io/badge/Telegram-%40nexcorepc-080D18?style=for-the-badge&logo=telegram&logoColor=42DDF5)](https://t.me/nexcorepc/)
+[![YouTube](https://img.shields.io/badge/YouTube-%40Skylake159-080D18?style=for-the-badge&logo=youtube&logoColor=FF2E93)](https://www.youtube.com/@Skylake159/videos)
+[![Steam](https://img.shields.io/badge/Steam-159rus-080D18?style=for-the-badge&logo=steam&logoColor=A78BFA)](https://steamcommunity.com/id/159rus/)
+[![GitHub](https://img.shields.io/badge/GitHub-Vektor010-080D18?style=for-the-badge&logo=github&logoColor=42DDF5)](https://github.com/Vektor010)
+
+**⭐ Если проект оказался полезен — поставь [Star](https://github.com/Vektor010/cs2-autoexec/stargazers) репозиторию и заходи в наш [Telegram](https://t.me/nexcorepc/)!**  
+`Vektor010 · NexCore PC Ecosystem · 2026`
+
 </div>

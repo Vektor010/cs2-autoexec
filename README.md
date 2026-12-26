@@ -44,7 +44,7 @@
 ```
 
 > [!NOTE]
-> Make sure `autoexec.cfg` and the `autoexec\` folder sit directly inside `cfg\` (not `cfg\autoexec\autoexec.cfg`).
+> Make sure `autoexec.cfg` and the `autoexec\` folder sit directly inside `cfg\` (not `cfg\autoexec\autoexec.cfg`). Main `.cfg` files at the repository root have **English** comments and console output; a full **Russian-commented** copy is available in [`ru/`](ru/) with identical binds and settings.
 
 3. Open **Steam** → **Library** → Right-click **Counter-Strike 2** → **Properties** → **Launch Options** and add:
 

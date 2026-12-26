@@ -58,11 +58,22 @@
 
 ## Features
 
-- **Zero Input Buffer:** Disables hidden engine sleep and buffering (`engine_no_focus_sleep 0`, `engine_low_latency_sleep_after_client_tick false`, `cl_net_buffer_ticks 0`, `battery_saver false`, `joystick 0`), sets `rate "1000000"`, and trims unnecessary CPU overhead (`cl_disable_ragdolls 1`, `cl_autohelp 0`, `demo_flush 0`, `r_drawparticles 0`).
-- **Clean 2026 Source 2 Syntax:** Removes legacy CS:GO leftovers (`cl_usenewbob`, `snd_mixahead`, deprecated crosshair vars, and `<unbound>` string binds) and clears startup console noise via `clear`.
-- **Hardware `scancode` Keybinds:** Controls remain 100% consistent regardless of active Windows keyboard layout, with zero overlapping binds.
+**New to CS2 configs?** An `autoexec` is a startup configuration that automatically loads your crosshair, audio, network, video, and keybinds every time CS2 launches — so you never lose settings after patches or dig through console commands.
+
+Unlike random configs pasted together from old CS:GO videos, this pack is built specifically for **CS2 (Source 2)** and organized cleanly:
+
+- **Drop-In & Layout-Independent:** Works out of the box on any keyboard language (`EN` / `RU` / `EU`) via hardware `scancode` mapping — Alt+Tabbing or switching OS language never breaks controls.
+- **Zero Input Buffer & Clean FPS:** Disables hidden engine sleep and buffering (`engine_no_focus_sleep 0`, `engine_low_latency_sleep_after_client_tick false`, `cl_net_buffer_ticks 0`, `battery_saver false`, `joystick 0`), sets `rate "1000000"`, and trims unnecessary CPU overhead (`cl_disable_ragdolls 1`, `cl_autohelp 0`, `demo_flush 0`, `r_drawparticles 0`).
+- **Clean 2026 Source 2 Syntax:** Zero dead CS:GO leftovers (`cl_usenewbob`, `snd_mixahead`, deprecated crosshair vars, `<unbound>` string binds); startup console clears cleanly via `clear`.
 - **Crisp Footstep Audio (`Crisp EQ`):** Uses `snd_headphone_eq 1`, forced stereo (`snd_surround_speakers 0`), disabled perspective correction, muted menu/round music (`0%`), calibrated 10s bomb warning (`12%`), and a 21-step quadratic volume mixer.
-- **Instant Practice Tooling:** Includes 7 ready-to-use modes (`prac`, `warmup`, `kz`, `lkz`, `bhop`, `vv`, `uidemo`) plus `knife` menu (`sv_cheats 1`).
+- **13 Modular Files + 7 Practice Modes:** Every setting lives in its own commented file (`crosshair.cfg`, `audio.cfg`, `keybinds.cfg`, etc.) plus ready-to-use practice modes (`prac`, `warmup`, `kz`, `lkz`, `bhop`, `vv`, `uidemo`) and `knife` menu (`sv_cheats 1`).
+
+| Comparison | CS2 Competitive Autoexec | Typical Random Configs |
+| :--- | :---: | :---: |
+| **CS2 Source 2 Syntax** | ✅ 100% valid 2026 commands | ❌ Broken CS:GO leftovers |
+| **Keyboard Layout (`RU` / `EN`)** | ✅ Hardware `scancode` (zero breaks) | ❌ Breaks on non-EN layouts |
+| **Structure** | ✅ 13 commented modules + 7 modes | ❌ One cluttered unreadable file |
+| **Audio & Crosshair** | ✅ `Crisp EQ` + static `2/2/0` + AUG/SG fix | ❌ Default or uncalibrated |
 
 ---
 

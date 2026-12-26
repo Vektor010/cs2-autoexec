@@ -49,16 +49,20 @@
 3. Open **Steam** → **Library** → Right-click **Counter-Strike 2** → **Properties** → **Launch Options** and add:
 
 ```text
-+exec autoexec -nojoy -full -forcenovsync -novid
++exec autoexec -nojoy -full -forcenovsync -novid -noreflex
 ```
 
 | Launch Option | What It Does & Advantage |
 | :--- | :--- |
 | **`+exec autoexec`** | **Activates this config automatically** every time CS2 starts (loads `autoexec.cfg` and all 13 modules). |
+| **`-nojoy`** | Disables joystick/gamepad polling so the game does not waste background input cycles. |
 | **`-full`** | Forces **Exclusive Fullscreen** mode (`+77.7 FPS` in our test vs. Borderless Windowed) for lower input latency. |
 | **`-forcenovsync`** | Prevents VSync from capping FPS or adding frame delay. |
-| **`-nojoy`** | Disables joystick/gamepad polling so the game does not waste background input cycles. |
 | **`-novid`** | Skips the startup intro video so CS2 launches faster. |
+| **`-noreflex`** *(optional)* | Completely disables **NVIDIA Reflex** initialization at the engine level so game updates never re-enable `LowLatencySleep` (remove it if you want to toggle Reflex in the in-game menu). |
+
+> [!TIP]
+> After launching CS2, double-check **Settings → Video → Display Mode** and make sure **Fullscreen** is selected (`cs2_video.txt` can occasionally revert to Fullscreen Windowed after updates).
 
 4. Launch CS2, open the console with <kbd>~</kbd>, and type `ae` to display the loaded module and keybind summary.
 

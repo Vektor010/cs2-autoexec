@@ -2,6 +2,16 @@
 
 All notable changes to **CS2 Competitive Autoexec 2026** are documented in this file.
 
+## [1.5.2] - 2026-12-26
+
+### Fixed & Improved
+- **Installer Reliability & Rollback (`Install-Autoexec.ps1`):**
+  - Fixed `Set-StrictMode -Version Latest` property check (`Get-SafeRegProp`) when `HKCU:\Software\Valve\Steam\SteamPath` is absent on fresh systems.
+  - Moved backups into a clean unified `cfg\_autoexec_backups\<timestamp>\` directory and added **1-click Restore** (`[R]` in menu / `-Restore` flag).
+  - Added auto-detection of the player's current CS2 sensitivity from `cs2_user_convars_0_slot0.vcfg` (`K` / `-KeepCurrentSens`) alongside the DPI → `832 eDPI` calculator.
+  - Handled missing `setting.nowindowborder` / `setting.r_low_latency` keys when fixing `cs2_video.txt`.
+- **CI (`release.yml`):** Enabled `FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true` to clear the Node 20 deprecation warning.
+
 ## [1.5.1] - 2026-12-26
 
 ### Fixed

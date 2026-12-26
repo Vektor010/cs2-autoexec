@@ -37,13 +37,13 @@
 ## Quick Installation
 
 ### Option A — 1-Click Installer (Recommended for Beginners)
-1. Go to **[Releases (v1.5.1)](https://github.com/Vektor010/cs2-autoexec/releases/latest)** and download your preferred archive:
-   - **`autoexec-en-v1.5.1.zip`** — English comments & console cheat sheet
-   - **`autoexec-ru-v1.5.1.zip`** — Russian comments & console cheat sheet (`ru/`)
+1. Go to **[Releases (v1.5.2)](https://github.com/Vektor010/cs2-autoexec/releases/latest)** and download your preferred archive:
+   - **`autoexec-en-v1.5.2.zip`** — English comments & console cheat sheet
+   - **`autoexec-ru-v1.5.2.zip`** — Russian comments & console cheat sheet (`ru/`)
 2. Extract anywhere and run **[`Install-Autoexec.bat`](Install-Autoexec.bat)**:
-   - Automatically finds your CS2 `cfg\` folder via Steam `libraryfolders.vdf`.
-   - Backs up your existing `cfg` files into `backup_autoexec_<timestamp>\`.
-   - Lets you choose **EN / RU**, a **Crosshair Preset** (`Red 2/2/0 + Dot`, `Pro Green 2/1/-2`, or `Cyan 1.5/1/-1 + Dot`), and your **mouse DPI** (auto-calculates `832 eDPI`).
+   - Automatically finds your CS2 `cfg\` folder via Steam `libraryfolders.vdf` and fixed-drive scan.
+   - Backs up your existing `cfg` files into `_autoexec_backups\<timestamp>\` (supports 1-click **`[R]` Restore**).
+   - Lets you choose **EN / RU**, a **Crosshair Preset** (`Red 2/2/0 + Dot`, `Pro Green 2/1/-2`, or `Cyan 1.5/1/-1 + Dot`), and either keep your current CS2 sensitivity (`K`) or auto-calculate `832 eDPI` from your **mouse DPI**.
    - Optionally checks `cs2_video.txt` and sets **Exclusive Fullscreen** (`nowindowborder "0"`) + **Reflex Off** (`r_low_latency "0"`).
 
 ### Option B — Manual Installation

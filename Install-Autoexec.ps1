@@ -4,15 +4,13 @@
 .DESCRIPTION
     Auto-detects Steam and Counter-Strike 2 cfg directory via registry, libraryfolders.vdf,
     and fixed-drive fallback. Creates timestamped backups in cfg\_autoexec_backups\<timestamp>,
-    supports 1-click Restore (-Restore), crosshair presets, DPI->832 eDPI or current CS2
-    sensitivity preservation, and cs2_video.txt Fullscreen + Reflex Off verification/fix.
+    supports 1-click Restore (-Restore), DPI->832 eDPI or current CS2 sensitivity preservation,
+    and cs2_video.txt Fullscreen + Reflex Off verification/fix.
 #>
 [CmdletBinding()]
 param(
     [ValidateSet('EN', 'RU', '')]
     [string]$Lang = '',
-    [ValidateSet('1', '2', '3', '')]
-    [string]$Crosshair = '',
     [int]$Dpi = 0,
     [switch]$KeepCurrentSens,
     [switch]$FixVideo,
@@ -267,24 +265,6 @@ if ($Restore) {
 $isRu = ($Lang -eq 'RU')
 $srcRoot = if ($isRu -and (Test-Path (Join-Path $scriptRoot 'ru\autoexec.cfg'))) { Join-Path $scriptRoot 'ru' } else { $scriptRoot }
 
-if (-not $Crosshair) {
-    Write-Host ""
-    if ($isRu) {
-        Write-Host "  Выберите прицел:" -ForegroundColor Cyan
-        Write-Host "  [1] Красный крест 2/2/0 + точка (по умолчанию)"
-        Write-Host "  [2] Зелёный Pro 2/1/-2 (без точки)"
-        Write-Host "  [3] Бирюзовый компактный 1.5/1/-1 + точка"
-        $Crosshair = Read-Host "  Выбор (1-3, Enter = 1)"
-    } else {
-        Write-Host "  Select crosshair preset:" -ForegroundColor Cyan
-        Write-Host "  [1] Red Static 2/2/0 + Dot (default)"
-        Write-Host "  [2] Pro Green 2/1/-2 (no dot)"
-        Write-Host "  [3] Cyan Compact 1.5/1/-1 + Dot"
-        $Crosshair = Read-Host "  Choice (1-3, Enter = 1)"
-    }
-    if ($Crosshair -notin @('1', '2', '3')) { $Crosshair = '1' }
-}
-
 $currentCs2Sens = Get-CurrentCs2Sensitivity -SteamPath $steamPath
 $sensToWrite = $null
 if ($KeepCurrentSens -and $currentCs2Sens) {
@@ -320,10 +300,8 @@ if (-not $DryRun) {
     }
 }
 
-# --- 3. Apply crosshair preset & sensitivity ---
-$targetCrosshair = Join-Path $cfgDir 'autoexec\crosshair.cfg'
+# --- 3. Apply sensitivity ---
 $targetSens = Join-Path $cfgDir 'autoexec\mouse_sensitivity.cfg'
-Update-CrosshairPreset -CrosshairFile $targetCrosshair -Preset $Crosshair -IsDryRun $DryRun
 $appliedSens = Set-SensitivityValue -SensFile $targetSens -Value $sensToWrite -IsDryRun $DryRun
 
 # --- 4. Check cs2_video.txt ---

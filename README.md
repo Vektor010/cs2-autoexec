@@ -43,7 +43,7 @@
 2. Extract anywhere and run **[`Install-Autoexec.bat`](Install-Autoexec.bat)**:
    - Automatically finds your CS2 `cfg\` folder via Steam `libraryfolders.vdf` and fixed-drive scan.
    - Backs up your existing `cfg` files into `_autoexec_backups\<timestamp>\` (supports 1-click **`[R]` Restore**).
-   - Lets you choose **EN / RU**, a **Crosshair Preset** (`Red 2/2/0 + Dot`, `Pro Green 2/1/-2`, or `Cyan 1.5/1/-1 + Dot`), and either keep your current CS2 sensitivity (`K`) or auto-calculate `832 eDPI` from your **mouse DPI**.
+   - Lets you choose **EN / RU** and either keep your current CS2 sensitivity (`K`) or auto-calculate `832 eDPI` from your **mouse DPI** (keeps your signature `2/2/0` crosshair intact).
    - Optionally checks `cs2_video.txt` and sets **Exclusive Fullscreen** (`nowindowborder "0"`) + **Reflex Off** (`r_low_latency "0"`).
 
 ### Option B — Manual Installation

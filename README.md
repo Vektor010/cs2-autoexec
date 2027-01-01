@@ -218,7 +218,7 @@ Open the console (<kbd>~</kbd>) on a local server and enter any shortcut from [`
 ## Benchmarks (`1920×1440`: `1104.5 Avg / 442.3 P1`)
 
 <div align="center">
-  <img src="assets/cs2_benchmark_dashboard.png" width="95%" alt="CS2 Benchmark Dashboard: 1104.5 Avg FPS, 442.3 P1, VProf and ZenTimings"/>
+  <img src="assets/cs2_1104fps_9850x3d_en.png" width="95%" alt="CS2 Benchmark Dashboard: 1104.5 Avg FPS, 442.3 P1, VProf and ZenTimings"/>
 </div>
 
 <br/>

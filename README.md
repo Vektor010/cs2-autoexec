@@ -246,11 +246,27 @@ Tested on **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 6
 
 ### Companion Vektor010 Stack (Windows, GPU & BIOS)
 - **[Win11 Gaming & Latency Optimizer](https://github.com/Vektor010/windows-11-gaming-optimizer)** — PCIe/GPU MSI mode, `MMCSS Games`, USB/NVMe anti-sleep, service cleanup, and `NV-Global-Gaming.nip`.
-- **BIOS / RAM / PBO:** MSI MPG X870E EDGE TI WIFI (`1.A93`), FMax `5650 MHz`, PBO CO (`-12/-4/-14/-7/-13/-13/-18/-16`), 64 GB DDR5 `6000 MT/s` 1:1 (`MCLK=UCLK=3000`, `FCLK=2100`), `CL28-36-28-40-76 1T`, `GDM Off`, `Power Down Off`, `tRFC 384`, `tREFI 65535`, `Nitro 1/2/0`.
+- **BIOS / RAM / CPU:** MSI MPG X870E EDGE TI WIFI (`1.A93`, AGESA `1.3.0.1d`), Ryzen 7 9850X3D, 64 GB (`2×32 GB`) ADATA DDR5 `6000 MT/s` 1:1 (`MCLK=UCLK=3000`, `FCLK=2100–2167`), `CL28-36-28-40-76 1T`, `Nitro 1/2/0`.
 
 <div align="center">
   <img src="assets/bios_ram_pbo_timings.png" width="90%" alt="RAM and PBO Timings (ZenTimings + Ryzen SDT)"/>
 </div>
+
+<details>
+<summary><b>⚙️ Full BIOS, Voltages, DDR5 Timings & Stability Results (9850X3D · 64 GB DR)</b></summary>
+
+<br/>
+
+| Category | Parameters |
+| :--- | :--- |
+| **Platform & RAM** | AMD Ryzen 7 9850X3D · MSI MPG X870E EDGE TI WIFI (`1.A93`) · `2×32 GB` Hynix Dual Rank (`6000 MT/s` 1:1, active P12 fan) |
+| **Clocks & Switches** | `MCLK=UCLK=3000 MHz` · `FCLK=2100` (`2167` testing) · `GDM=Disabled` · `Power Down=Disabled` · `Nitro=1/2/0` · `BankSwapMode=Swap APU` · `Spread Spectrum=Disabled` · `Curve Optimizer=Disabled` (FCLK stability) |
+| **Voltages** | `VSOC 1.185V` · `MEM VDD 1.400V` · `MEM VDDQ 1.300V` · `CPU VDDIO 1.300V` · `CLDO VDDP 0.90–0.95V` · `VDDG=Auto` · `ODT/RTT=Auto` |
+| **Main Timings** | `tCL 28` · `tRCDWR 16` · `tRCDRD 36` · `tRP 28` · `tRAS 40` · `tRC 76` · `tWR 48` · `tRFC1 384` · `tREFI 65535` |
+| **Sub & Turn Around** | `tRTP 12` · `tRRDL 12` · `tRRDS 8` · `tFAW 32` · `tWTRL 14` · `tWTRS 3` · `tRDRDSCL 5` · `tWRWRSCL 6` · `tRDRDSC/tWRWRSC 1/1` · `tRDRDSD/DD 8/8` · `tWRWRSD/DD 8/8` · `tWRRD 7` · `tRDWR 16` |
+| **Verified Stability** | **Linpack Xtreme** (`FCLK 2167`, `Nitro 1/2/0`, no core parking): `636.82 Avg / 638.31 Max GFlops` (`PASSED`) · **TM5** (`DDR5 Ryzen3D`, 4+ cycles): `0` errors · **AIDA64** (`FCLK 2000`): `63927 / 89154 / 63202 MB/s`, `67.2 ns` |
+
+</details>
 
 </details>
 

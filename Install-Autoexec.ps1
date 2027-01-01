@@ -97,7 +97,7 @@ function Backup-ExistingConfig {
 }
 
 function Restore-LatestBackup {
-    param([string]$CfgDir, [bool]$IsDryRun)
+    param([string]$CfgDir, [string]$SteamPath, [bool]$IsDryRun)
     $backupRoot = Join-Path $CfgDir '_autoexec_backups'
     if (-not (Test-Path $backupRoot)) { return $null }
     $latest = Get-ChildItem $backupRoot -Directory | Sort-Object Name -Descending | Select-Object -First 1
@@ -114,6 +114,12 @@ function Restore-LatestBackup {
                 $dstSub = Join-Path $CfgDir $sub
                 New-Item -ItemType Directory -Force -Path $dstSub | Out-Null
                 Copy-Item (Join-Path $srcSub '*') $dstSub -Recurse -Force
+            }
+        }
+        if ($SteamPath -and (Test-Path (Join-Path $SteamPath 'userdata'))) {
+            Get-ChildItem (Join-Path $SteamPath 'userdata') -Recurse -Filter 'cs2_video.txt.bak' -ErrorAction SilentlyContinue | ForEach-Object {
+                $origVideo = Join-Path $_.DirectoryName 'cs2_video.txt'
+                Copy-Item $_.FullName $origVideo -Force
             }
         }
     }
@@ -133,42 +139,6 @@ function Get-CurrentCs2Sensitivity {
         }
     }
     return $null
-}
-
-function Update-CrosshairPreset {
-    param([string]$CrosshairFile, [string]$Preset, [bool]$IsDryRun)
-    if ($Preset -eq '1' -or -not (Test-Path $CrosshairFile)) { return }
-    $content = Get-Content $CrosshairFile -Raw -Encoding UTF8
-
-    if ($Preset -eq '2') {
-        $map = @{
-            'cl_crosshairdot'       = '0'
-            'cl_crosshairsize'      = '2'
-            'cl_crosshairthickness' = '1'
-            'cl_crosshairgap'       = '-2'
-            'cl_crosshaircolor_r'   = '0'
-            'cl_crosshaircolor_g'   = '255'
-            'cl_crosshaircolor_b'   = '0'
-        }
-    } elseif ($Preset -eq '3') {
-        $map = @{
-            'cl_crosshairdot'       = '1'
-            'cl_crosshairsize'      = '1.5'
-            'cl_crosshairthickness' = '1'
-            'cl_crosshairgap'       = '-1'
-            'cl_crosshaircolor_r'   = '0'
-            'cl_crosshaircolor_g'   = '255'
-            'cl_crosshaircolor_b'   = '255'
-        }
-    } else { return }
-
-    foreach ($k in $map.Keys) {
-        $val = $map[$k]
-        $content = [regex]::Replace($content, "(?m)^($k\s+)\S+", "`${1}$val")
-    }
-    if (-not $IsDryRun) {
-        [System.IO.File]::WriteAllText($CrosshairFile, $content, [System.Text.UTF8Encoding]::new($false))
-    }
 }
 
 function Set-SensitivityValue {
@@ -253,7 +223,7 @@ if (-not $Lang -and -not $Restore) {
 }
 
 if ($Restore) {
-    $restoredFrom = Restore-LatestBackup -CfgDir $cfgDir -IsDryRun $DryRun
+    $restoredFrom = Restore-LatestBackup -CfgDir $cfgDir -SteamPath $steamPath -IsDryRun $DryRun
     if ($restoredFrom) {
         Write-Host "  [RESTORE] Restored backup from: $restoredFrom -> $cfgDir" -ForegroundColor Green
     } else {

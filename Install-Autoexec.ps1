@@ -58,9 +58,11 @@ function Find-CS2CfgPath {
         $vdf = Join-Path $SteamPath 'steamapps\libraryfolders.vdf'
         if (Test-Path $vdf) {
             $raw = Get-Content $vdf -Raw -Encoding UTF8
-            foreach ($m in [regex]::Matches($raw, '"path"\s+"([^"]+)"')) {
-                $libPath = ($m.Groups[1].Value -replace '\\\\', '\') -replace '/', '\'
-                $candidates.Add((Join-Path $libPath $relCfg))
+            if (-not [string]::IsNullOrEmpty($raw)) {
+                foreach ($m in [regex]::Matches($raw, '"path"\s+"([^"]+)"')) {
+                    $libPath = ($m.Groups[1].Value -replace '\\\\', '\') -replace '/', '\'
+                    $candidates.Add((Join-Path $libPath $relCfg))
+                }
             }
         }
     }
@@ -82,7 +84,7 @@ function Backup-ExistingConfig {
     $existing = @($targets | Where-Object { Test-Path (Join-Path $CfgDir $_) })
     if ($existing.Count -eq 0) { return $null }
 
-    $stamp = Get-Date -Format 'yyyyMMdd_HHmmss'
+    $stamp = Get-Date -Format 'yyyyMMdd_HHmmss_fff'
     $backupRoot = Join-Path $CfgDir '_autoexec_backups'
     $backupDir = Join-Path $backupRoot $stamp
     if (-not $IsDryRun) {
@@ -145,6 +147,7 @@ function Set-SensitivityValue {
     param([string]$SensFile, [string]$Value, [bool]$IsDryRun)
     if (-not $Value -or -not (Test-Path $SensFile)) { return $null }
     $content = Get-Content $SensFile -Raw -Encoding UTF8
+    if ([string]::IsNullOrEmpty($content)) { return $null }
     $content = [regex]::Replace($content, '(?m)^(sensitivity\s+)"[^"]+"', "`${1}`"$Value`"")
     if (-not $IsDryRun) {
         [System.IO.File]::WriteAllText($SensFile, $content, [System.Text.UTF8Encoding]::new($false))
@@ -161,6 +164,7 @@ function Inspect-Cs2VideoFiles {
     $videoFiles = Get-ChildItem $userdata -Recurse -Filter 'cs2_video.txt' -ErrorAction SilentlyContinue
     foreach ($vf in $videoFiles) {
         $raw = Get-Content $vf.FullName -Raw -Encoding UTF8
+        if ([string]::IsNullOrEmpty($raw)) { continue }
         $fullscreen = if ($raw -match '"setting\.fullscreen"\s+"(\d+)"') { $Matches[1] } else { 'missing' }
         $borderless = if ($raw -match '"setting\.nowindowborder"\s+"(\d+)"') { $Matches[1] } else { 'missing' }
         $reflex = if ($raw -match '"setting\.r_low_latency"\s+"(\d+)"') { $Matches[1] } else { 'missing' }

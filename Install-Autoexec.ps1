@@ -161,13 +161,19 @@ function Inspect-Cs2VideoFiles {
     $videoFiles = Get-ChildItem $userdata -Recurse -Filter 'cs2_video.txt' -ErrorAction SilentlyContinue
     foreach ($vf in $videoFiles) {
         $raw = Get-Content $vf.FullName -Raw -Encoding UTF8
+        $fullscreen = if ($raw -match '"setting\.fullscreen"\s+"(\d+)"') { $Matches[1] } else { 'missing' }
         $borderless = if ($raw -match '"setting\.nowindowborder"\s+"(\d+)"') { $Matches[1] } else { 'missing' }
         $reflex = if ($raw -match '"setting\.r_low_latency"\s+"(\d+)"') { $Matches[1] } else { 'missing' }
         $fixed = $false
-        if ($ApplyFix -and ($borderless -ne '0' -or $reflex -ne '0')) {
+        if ($ApplyFix -and ($fullscreen -ne '1' -or $borderless -ne '0' -or $reflex -ne '0')) {
             if (-not $IsDryRun) {
                 Copy-Item $vf.FullName "$($vf.FullName).bak" -Force
                 $updated = $raw
+                if ($fullscreen -eq 'missing') {
+                    $updated = [regex]::Replace($updated, '(\s*\}\s*)$', "`r`n`t`"setting.fullscreen`"`t`t`"1`"`$1")
+                } else {
+                    $updated = $updated -replace '("setting\.fullscreen"\s+")\d+(")', '${1}1$2'
+                }
                 if ($borderless -eq 'missing') {
                     $updated = [regex]::Replace($updated, '(\s*\}\s*)$', "`r`n`t`"setting.nowindowborder`"`t`t`"0`"`$1")
                 } else {
@@ -184,6 +190,7 @@ function Inspect-Cs2VideoFiles {
         }
         $results += [PSCustomObject]@{
             Path           = $vf.FullName
+            Fullscreen     = $fullscreen
             NoWindowBorder = $borderless
             Reflex         = $reflex
             Fixed          = $fixed
@@ -205,20 +212,24 @@ if (-not (Test-Path $cfgDir)) {
 }
 
 if (-not $Lang -and -not $Restore) {
-    Write-Host ""
-    Write-Host "  ======================================================" -ForegroundColor Cyan
-    Write-Host "    CS2 COMPETITIVE AUTOEXEC · 1-CLICK INSTALLER" -ForegroundColor White
-    Write-Host "  ======================================================" -ForegroundColor Cyan
-    Write-Host "  [1] Install English (EN)" -ForegroundColor Green
-    Write-Host "  [2] Установить Русский (RU)" -ForegroundColor Yellow
-    Write-Host "  [R] Restore previous config from backup / Откатить бэкап" -ForegroundColor Magenta
-    $choice = Read-Host "  Select option (1 / 2 / R, default 1)"
-    if ($choice -match '^(r|R|к|К)$') {
-        $Restore = $true
-    } elseif ($choice -eq '2') {
-        $Lang = 'RU'
-    } else {
+    if ($DryRun) {
         $Lang = 'EN'
+    } else {
+        Write-Host ""
+        Write-Host "  ======================================================" -ForegroundColor Cyan
+        Write-Host "    CS2 COMPETITIVE AUTOEXEC · 1-CLICK INSTALLER" -ForegroundColor White
+        Write-Host "  ======================================================" -ForegroundColor Cyan
+        Write-Host "  [1] Install English (EN)" -ForegroundColor Green
+        Write-Host "  [2] Установить Русский (RU)" -ForegroundColor Yellow
+        Write-Host "  [R] Restore previous config from backup / Откатить бэкап" -ForegroundColor Magenta
+        $choice = Read-Host "  Select option (1 / 2 / R, default 1)"
+        if ($choice -match '^(r|R|к|К)$') {
+            $Restore = $true
+        } elseif ($choice -eq '2') {
+            $Lang = 'RU'
+        } else {
+            $Lang = 'EN'
+        }
     }
 }
 
@@ -277,7 +288,7 @@ $appliedSens = Set-SensitivityValue -SensFile $targetSens -Value $sensToWrite -I
 # --- 4. Check cs2_video.txt ---
 $videoReports = @(Inspect-Cs2VideoFiles -SteamPath $steamPath -ApplyFix $FixVideo -IsDryRun $DryRun)
 if ($videoReports.Count -gt 0 -and -not $FixVideo -and -not $DryRun -and -not $CustomCfgDir) {
-    $needsFix = @($videoReports | Where-Object { $_.NoWindowBorder -ne '0' -or $_.Reflex -ne '0' })
+    $needsFix = @($videoReports | Where-Object { $_.Fullscreen -ne '1' -or $_.NoWindowBorder -ne '0' -or $_.Reflex -ne '0' })
     if ($needsFix.Count -gt 0) {
         $vMsg = if ($isRu) { "  Обнаружен cs2_video.txt не в Полном экране или с Reflex. Исправить на Fullscreen + Reflex Off? (y/N)" } else { "  Found cs2_video.txt without Exclusive Fullscreen or with Reflex ON. Fix to Fullscreen + Reflex Off? (y/N)" }
         $ans = Read-Host $vMsg

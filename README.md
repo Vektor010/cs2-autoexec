@@ -215,12 +215,7 @@ Open the console (<kbd>~</kbd>) on a local server and enter any shortcut from [`
 
 ---
 
-## Benchmarks
-
-<details>
-<summary><b>FPS Benchmark Record (1920×1440: 1104.5 Avg / 442.3 P1 · 1% Low Record), What to Keep Off, and Windows / BIOS Stack</b></summary>
-
-<br/>
+## Benchmarks (`1920×1440`: `1104.5 Avg / 442.3 P1`)
 
 <div align="center">
   <img src="assets/cs2_benchmark_dashboard.png" width="95%" alt="CS2 Benchmark Dashboard: 1104.5 Avg FPS, 442.3 P1, VProf and ZenTimings"/>
@@ -237,6 +232,9 @@ Tested on **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 6
 | NVIDIA Profile + App-Controlled AF (`FCLK 2000`, `tRP 36`) | `1122.2` | `425.0` | `0.89 / 2.35 ms` |
 | **Latest: Retuned RAM (`FCLK 2100`, `tRP 28`, `Nitro 1/2/0`)** | **`1104.5`** | **`442.3`** | **`0.91 / 2.26 ms`** |
 
+<details>
+<summary><b>⚙️ Settings to Keep Off, Companion Stack & Full BIOS / DDR5 Timings</b></summary>
+
 ### Settings to Keep Disabled at High FPS
 1. **NVIDIA Reflex (`r_low_latency 2`):** Inserts `LowLatencySleep` (up to `0.60 ms`/frame) at 1000+ FPS — keep `r_low_latency 0`.
 2. **`engine_low_latency_sleep_after_client_tick true`:** Keep `false`.
@@ -248,9 +246,6 @@ Tested on **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 6
 - **[Win11 Gaming & Latency Optimizer](https://github.com/Vektor010/windows-11-gaming-optimizer)** — PCIe/GPU MSI mode, `MMCSS Games`, USB/NVMe anti-sleep, service cleanup, and `NV-Global-Gaming.nip`.
 - **BIOS / RAM / CPU:** MSI MPG X870E EDGE TI WIFI (`1.A93`, AGESA `1.3.0.1d`), Ryzen 7 9850X3D, 64 GB (`2×32 GB`) ADATA DDR5 `6000 MT/s` 1:1 (`MCLK=UCLK=3000`, `FCLK=2100–2167`), `CL28-36-28-40-76 1T`, `Nitro 1/2/0`.
 
-<details>
-<summary><b>⚙️ Full BIOS, Voltages, DDR5 Timings & Stability Results (9850X3D · 64 GB DR)</b></summary>
-
 <br/>
 
 | Category | Parameters |
@@ -261,8 +256,6 @@ Tested on **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 6
 | **Main Timings** | `tCL 28` · `tRCDWR 16` · `tRCDRD 36` · `tRP 28` · `tRAS 40` · `tRC 76` · `tWR 48` · `tRFC1 384` · `tREFI 65535` |
 | **Sub & Turn Around** | `tRTP 12` · `tRRDL 12` · `tRRDS 8` · `tFAW 32` · `tWTRL 14` · `tWTRS 3` · `tRDRDSCL 5` · `tWRWRSCL 6` · `tRDRDSC/tWRWRSC 1/1` · `tRDRDSD/DD 8/8` · `tWRWRSD/DD 8/8` · `tWRRD 7` · `tRDWR 16` |
 | **Verified Stability** | **Linpack Xtreme** (`FCLK 2167`, `Nitro 1/2/0`, no core parking): `636.82 Avg / 638.31 Max GFlops` (`PASSED`) · **TM5** (`DDR5 Ryzen3D`, 4+ cycles): `0` errors · **AIDA64** (`FCLK 2000`): `63927 / 89154 / 63202 MB/s`, `67.2 ns` |
-
-</details>
 
 </details>
 

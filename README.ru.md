@@ -215,12 +215,7 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 
 ---
 
-## Бенчмарки
-
-<details>
-<summary><b>Тестовый замер FPS (1920×1440: 1104.5 Avg / 442.3 P1 · рекорд 1% Low), ограничения и стек Windows / BIOS</b></summary>
-
-<br/>
+## Бенчмарки (`1920×1440`: `1104.5 Avg / 442.3 P1`)
 
 <div align="center">
   <img src="assets/cs2_benchmark_dashboard.ru.png" width="95%" alt="Дашборд замера CS2: 1104.5 Avg FPS, 442.3 P1, VProf и ZenTimings"/>
@@ -237,6 +232,9 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 | Профиль NVIDIA + анизотропка от игры (`FCLK 2000`, `tRP 36`) | `1122.2` | `425.0` | `0.89 / 2.35 мс` |
 | **Финал: новые тайминги ОЗУ (`FCLK 2100`, `tRP 28`, `Nitro 1/2/0`)** | **`1104.5`** | **`442.3`** | **`0.91 / 2.26 мс`** |
 
+<details>
+<summary><b>⚙️ Что не включать, стек Windows и полные настройки BIOS / DDR5</b></summary>
+
 ### Что не рекомендуется включать при высоком FPS
 1. **NVIDIA Reflex (`r_low_latency 2`):** при 1000+ FPS добавляет `LowLatencySleep` (до `0.60 мс` на кадр) — держите `r_low_latency 0`.
 2. **`engine_low_latency_sleep_after_client_tick true`:** оставляйте `false`.
@@ -248,9 +246,6 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 - **[Win11 Gaming & Latency Optimizer](https://github.com/Vektor010/windows-11-gaming-optimizer)** — MSI-прерывания PCIe/GPU, `MMCSS Games`, отключение энергосбережения USB/NVMe, очистка служб и `NV-Global-Gaming.nip`.
 - **BIOS / ОЗУ / CPU:** MSI MPG X870E EDGE TI WIFI (`1.A93`, AGESA `1.3.0.1d`), Ryzen 7 9850X3D, 64 GB (`2×32 ГБ`) ADATA DDR5 `6000 MT/s` 1:1 (`MCLK=UCLK=3000`, `FCLK=2100–2167`), `CL28-36-28-40-76 1T`, `Nitro 1/2/0`.
 
-<details>
-<summary><b>⚙️ Полные настройки BIOS, напряжения, тайминги DDR5 и тесты стабильности (9850X3D · 64 GB DR)</b></summary>
-
 <br/>
 
 | Раздел | Параметры |
@@ -261,8 +256,6 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 | **Основные тайминги** | `tCL 28` · `tRCDWR 16` · `tRCDRD 36` · `tRP 28` · `tRAS 40` · `tRC 76` · `tWR 48` · `tRFC1 384` · `tREFI 65535` |
 | **Вторичные и Turn Around** | `tRTP 12` · `tRRDL 12` · `tRRDS 8` · `tFAW 32` · `tWTRL 14` · `tWTRS 3` · `tRDRDSCL 5` · `tWRWRSCL 6` · `tRDRDSC/tWRWRSC 1/1` · `tRDRDSD/DD 8/8` · `tWRWRSD/DD 8/8` · `tWRRD 7` · `tRDWR 16` |
 | **Тесты стабильности** | **Linpack Xtreme** (`FCLK 2167`, `Nitro 1/2/0`, план без парковки ядер): `636.82 Avg / 638.31 Max GFlops` (`PASSED`) · **TM5** (`DDR5 Ryzen3D`, 4+ цикла): `0` ошибок · **AIDA64** (`FCLK 2000`): `63927 / 89154 / 63202 МБ/с`, `67.2 нс` |
-
-</details>
 
 </details>
 

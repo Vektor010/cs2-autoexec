@@ -218,23 +218,24 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 ## Бенчмарки
 
 <details>
-<summary><b>Тестовый замер FPS (1920×1440: 1122.2 Avg / 425.0 P1), рекомендованные ограничения и стек Windows / BIOS</b></summary>
+<summary><b>Тестовый замер FPS (1920×1440: 1104.5 Avg / 442.3 P1 · рекорд 1% Low), ограничения и стек Windows / BIOS</b></summary>
 
 <br/>
 
 <div align="center">
-  <img src="assets/cs2_vprof_1122fps.png" width="90%" alt="Замер CS2 VProf: 1122.2 Avg FPS и 425.0 P1"/>
+  <img src="assets/cs2_vprof_1104fps_442p1.png" width="90%" alt="Замер CS2 VProf: 1104.5 Avg FPS и 442.3 P1"/>
 </div>
 
 <br/>
 
-Замер выполнен на **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 64 GB DDR5 6000 MHz** (карта `fpsheaven` / `BY ANGEL`, 120 секунд, 134 285 кадров):
+Замер выполнен на **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 64 GB DDR5 6000 MHz** (карта `fpsheaven` / `BY ANGEL`, 120 секунд, 132 162 кадра):
 
 | Этап настройки | Средний FPS (`Avg`) | 1% Low (`P1`) | `FrameTotal` (`Avg / P99`) |
 | :--- | :---: | :---: | :---: |
 | До оптимизации (Окно без рамки + Reflex Boost) | `1018.3` | `394.2` | `0.98 / 2.54 мс` |
 | Полный экран + Reflex Выкл + движок CS2 | `1096.0` | `389.5` | `0.91 / 2.57 мс` |
-| **Финал: профиль NVIDIA + анизотропка от игры** | **`1122.2`** | **`425.0`** | **`0.89 / 2.35 мс`** |
+| Профиль NVIDIA + анизотропка от игры (`FCLK 2000`, `tRP 36`) | `1122.2` | `425.0` | `0.89 / 2.35 мс` |
+| **Финал: новые тайминги ОЗУ (`FCLK 2100`, `tRP 28`, `Nitro 1/2/0`)** | **`1104.5`** | **`442.3`** | **`0.91 / 2.26 мс`** |
 
 ### Что не рекомендуется включать при высоком FPS
 1. **NVIDIA Reflex (`r_low_latency 2`):** при 1000+ FPS добавляет `LowLatencySleep` (до `0.60 мс` на кадр) — держите `r_low_latency 0`.
@@ -245,7 +246,7 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 
 ### Сопутствующий стек Vektor010 (Windows, GPU и BIOS)
 - **[Win11 Gaming & Latency Optimizer](https://github.com/Vektor010/windows-11-gaming-optimizer)** — MSI-прерывания PCIe/GPU, `MMCSS Games`, отключение энергосбережения USB/NVMe, очистка служб и `NV-Global-Gaming.nip`.
-- **BIOS / ОЗУ / PBO:** MSI MPG X870E EDGE TI WIFI (`1.A93`), FMax `5650 MHz`, PBO CO (`-12/-4/-14/-7/-13/-13/-18/-16`), 64 GB DDR5 `6000 MT/s` 1:1 (`MCLK=UCLK=3000`, `FCLK=2000`), `CL28-36-36-40-76 1T`, `GDM Off`, `Power Down Off`, `tRFC 360`, `tREFI 65535`, `Nitro 1/2/1`.
+- **BIOS / ОЗУ / PBO:** MSI MPG X870E EDGE TI WIFI (`1.A93`), FMax `5650 MHz`, PBO CO (`-12/-4/-14/-7/-13/-13/-18/-16`), 64 GB DDR5 `6000 MT/s` 1:1 (`MCLK=UCLK=3000`, `FCLK=2100`), `CL28-36-28-40-76 1T`, `GDM Off`, `Power Down Off`, `tRFC 384`, `tREFI 65535`, `Nitro 1/2/0`.
 
 <div align="center">
   <img src="assets/bios_ram_pbo_timings.png" width="90%" alt="Тайминги ОЗУ и настройки PBO (ZenTimings + Ryzen SDT)"/>

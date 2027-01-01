@@ -218,23 +218,24 @@ Open the console (<kbd>~</kbd>) on a local server and enter any shortcut from [`
 ## Benchmarks
 
 <details>
-<summary><b>FPS Benchmark Record (1920×1440: 1122.2 Avg / 425.0 P1), What to Keep Off, and Windows / BIOS Stack</b></summary>
+<summary><b>FPS Benchmark Record (1920×1440: 1104.5 Avg / 442.3 P1 · 1% Low Record), What to Keep Off, and Windows / BIOS Stack</b></summary>
 
 <br/>
 
 <div align="center">
-  <img src="assets/cs2_vprof_1122fps.png" width="90%" alt="CS2 VProf Benchmark: 1122.2 Avg FPS and 425.0 P1"/>
+  <img src="assets/cs2_vprof_1104fps_442p1.png" width="90%" alt="CS2 VProf Benchmark: 1104.5 Avg FPS and 442.3 P1"/>
 </div>
 
 <br/>
 
-Tested on **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 64 GB DDR5 6000 MHz** (`fpsheaven` / `BY ANGEL`, 120s, 134,285 frames):
+Tested on **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 64 GB DDR5 6000 MHz** (`fpsheaven` / `BY ANGEL`, 120s, 132,162 frames):
 
 | Stage | Avg FPS | 1% Low (`P1`) | `FrameTotal` (`Avg / P99`) |
 | :--- | :---: | :---: | :---: |
 | Baseline (Borderless + Reflex Boost) | `1018.3` | `394.2` | `0.98 / 2.54 ms` |
 | Exclusive Fullscreen + Reflex Off + Engine Tune | `1096.0` | `389.5` | `0.91 / 2.57 ms` |
-| **Final: NVIDIA Profile + App-Controlled AF** | **`1122.2`** | **`425.0`** | **`0.89 / 2.35 ms`** |
+| NVIDIA Profile + App-Controlled AF (`FCLK 2000`, `tRP 36`) | `1122.2` | `425.0` | `0.89 / 2.35 ms` |
+| **Latest: Retuned RAM (`FCLK 2100`, `tRP 28`, `Nitro 1/2/0`)** | **`1104.5`** | **`442.3`** | **`0.91 / 2.26 ms`** |
 
 ### Settings to Keep Disabled at High FPS
 1. **NVIDIA Reflex (`r_low_latency 2`):** Inserts `LowLatencySleep` (up to `0.60 ms`/frame) at 1000+ FPS — keep `r_low_latency 0`.
@@ -245,7 +246,7 @@ Tested on **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 6
 
 ### Companion Vektor010 Stack (Windows, GPU & BIOS)
 - **[Win11 Gaming & Latency Optimizer](https://github.com/Vektor010/windows-11-gaming-optimizer)** — PCIe/GPU MSI mode, `MMCSS Games`, USB/NVMe anti-sleep, service cleanup, and `NV-Global-Gaming.nip`.
-- **BIOS / RAM / PBO:** MSI MPG X870E EDGE TI WIFI (`1.A93`), FMax `5650 MHz`, PBO CO (`-12/-4/-14/-7/-13/-13/-18/-16`), 64 GB DDR5 `6000 MT/s` 1:1 (`MCLK=UCLK=3000`, `FCLK=2000`), `CL28-36-36-40-76 1T`, `GDM Off`, `Power Down Off`, `tRFC 360`, `tREFI 65535`, `Nitro 1/2/1`.
+- **BIOS / RAM / PBO:** MSI MPG X870E EDGE TI WIFI (`1.A93`), FMax `5650 MHz`, PBO CO (`-12/-4/-14/-7/-13/-13/-18/-16`), 64 GB DDR5 `6000 MT/s` 1:1 (`MCLK=UCLK=3000`, `FCLK=2100`), `CL28-36-28-40-76 1T`, `GDM Off`, `Power Down Off`, `tRFC 384`, `tREFI 65535`, `Nitro 1/2/0`.
 
 <div align="center">
   <img src="assets/bios_ram_pbo_timings.png" width="90%" alt="RAM and PBO Timings (ZenTimings + Ryzen SDT)"/>

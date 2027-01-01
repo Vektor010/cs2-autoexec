@@ -21,6 +21,11 @@ param(
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
+$utf8NoBom = [System.Text.UTF8Encoding]::new($false)
+[Console]::InputEncoding  = $utf8NoBom
+[Console]::OutputEncoding = $utf8NoBom
+$OutputEncoding           = $utf8NoBom
+try { if ([Environment]::UserInteractive) { & chcp.com 65001 2>$null | Out-Null } } catch {}
 
 function Get-SafeRegProp {
     param([object]$Obj, [string]$Name)
@@ -112,10 +117,13 @@ function Restore-LatestBackup {
         }
         foreach ($sub in @('autoexec', 'gamemodes')) {
             $srcSub = Join-Path $latest.FullName $sub
-            if (Test-Path $srcSub) {
+            if (Test-Path -LiteralPath $srcSub) {
                 $dstSub = Join-Path $CfgDir $sub
                 New-Item -ItemType Directory -Force -Path $dstSub | Out-Null
-                Copy-Item (Join-Path $srcSub '*') $dstSub -Recurse -Force
+                $subItems = @(Get-ChildItem -LiteralPath $srcSub -Force -ErrorAction SilentlyContinue)
+                if ($subItems.Count -gt 0) {
+                    Copy-Item -LiteralPath $subItems.FullName -Destination $dstSub -Recurse -Force
+                }
             }
         }
         if ($SteamPath -and (Test-Path (Join-Path $SteamPath 'userdata'))) {
@@ -143,19 +151,20 @@ function Get-CurrentCs2Sensitivity {
     return $null
 }
 
-function Set-SensitivityValue {
+function Update-SensitivityValue {
+    [CmdletBinding(SupportsShouldProcess)]
     param([string]$SensFile, [string]$Value, [bool]$IsDryRun)
-    if (-not $Value -or -not (Test-Path $SensFile)) { return $null }
-    $content = Get-Content $SensFile -Raw -Encoding UTF8
+    if (-not $Value -or -not (Test-Path -LiteralPath $SensFile)) { return $null }
+    $content = Get-Content -LiteralPath $SensFile -Raw -Encoding UTF8
     if ([string]::IsNullOrEmpty($content)) { return $null }
     $content = [regex]::Replace($content, '(?m)^(sensitivity\s+)"[^"]+"', "`${1}`"$Value`"")
-    if (-not $IsDryRun) {
+    if (-not $IsDryRun -and $PSCmdlet.ShouldProcess($SensFile, "Set sensitivity=$Value")) {
         [System.IO.File]::WriteAllText($SensFile, $content, [System.Text.UTF8Encoding]::new($false))
     }
     return $Value
 }
 
-function Inspect-Cs2VideoFiles {
+function Get-Cs2VideoConfig {
     param([string]$SteamPath, [bool]$ApplyFix, [bool]$IsDryRun)
     if (-not $SteamPath) { return @() }
     $userdata = Join-Path $SteamPath 'userdata'
@@ -287,17 +296,17 @@ if (-not $DryRun) {
 
 # --- 3. Apply sensitivity ---
 $targetSens = Join-Path $cfgDir 'autoexec\mouse_sensitivity.cfg'
-$appliedSens = Set-SensitivityValue -SensFile $targetSens -Value $sensToWrite -IsDryRun $DryRun
+$appliedSens = Update-SensitivityValue -SensFile $targetSens -Value $sensToWrite -IsDryRun $DryRun
 
 # --- 4. Check cs2_video.txt ---
-$videoReports = @(Inspect-Cs2VideoFiles -SteamPath $steamPath -ApplyFix $FixVideo -IsDryRun $DryRun)
+$videoReports = @(Get-Cs2VideoConfig -SteamPath $steamPath -ApplyFix $FixVideo -IsDryRun $DryRun)
 if ($videoReports.Count -gt 0 -and -not $FixVideo -and -not $DryRun -and -not $CustomCfgDir) {
     $needsFix = @($videoReports | Where-Object { $_.Fullscreen -ne '1' -or $_.NoWindowBorder -ne '0' -or $_.Reflex -ne '0' })
     if ($needsFix.Count -gt 0) {
         $vMsg = if ($isRu) { "  Обнаружен cs2_video.txt не в Полном экране или с Reflex. Исправить на Fullscreen + Reflex Off? (y/N)" } else { "  Found cs2_video.txt without Exclusive Fullscreen or with Reflex ON. Fix to Fullscreen + Reflex Off? (y/N)" }
         $ans = Read-Host $vMsg
         if ($ans -match '^(y|yes|д|да)$') {
-            $videoReports = @(Inspect-Cs2VideoFiles -SteamPath $steamPath -ApplyFix $true -IsDryRun $DryRun)
+            $videoReports = @(Get-Cs2VideoConfig -SteamPath $steamPath -ApplyFix $true -IsDryRun $DryRun)
         }
     }
 }

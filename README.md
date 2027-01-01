@@ -223,7 +223,7 @@ Open the console (<kbd>~</kbd>) on a local server and enter any shortcut from [`
 <br/>
 
 <div align="center">
-  <img src="assets/cs2_vprof_1104fps_442p1.png" width="90%" alt="CS2 VProf Benchmark: 1104.5 Avg FPS and 442.3 P1"/>
+  <img src="assets/cs2_benchmark_dashboard.png" width="95%" alt="CS2 Benchmark Dashboard: 1104.5 Avg FPS, 442.3 P1, VProf and ZenTimings"/>
 </div>
 
 <br/>
@@ -247,10 +247,6 @@ Tested on **Windows 11 Pro 26H2 (Build 26300) · RTX 5080 + Ryzen 7 9850X3D · 6
 ### Companion Vektor010 Stack (Windows, GPU & BIOS)
 - **[Win11 Gaming & Latency Optimizer](https://github.com/Vektor010/windows-11-gaming-optimizer)** — PCIe/GPU MSI mode, `MMCSS Games`, USB/NVMe anti-sleep, service cleanup, and `NV-Global-Gaming.nip`.
 - **BIOS / RAM / CPU:** MSI MPG X870E EDGE TI WIFI (`1.A93`, AGESA `1.3.0.1d`), Ryzen 7 9850X3D, 64 GB (`2×32 GB`) ADATA DDR5 `6000 MT/s` 1:1 (`MCLK=UCLK=3000`, `FCLK=2100–2167`), `CL28-36-28-40-76 1T`, `Nitro 1/2/0`.
-
-<div align="center">
-  <img src="assets/bios_ram_pbo_timings.png" width="90%" alt="RAM and PBO Timings (ZenTimings + Ryzen SDT)"/>
-</div>
 
 <details>
 <summary><b>⚙️ Full BIOS, Voltages, DDR5 Timings & Stability Results (9850X3D · 64 GB DR)</b></summary>

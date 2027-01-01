@@ -223,7 +223,7 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 <br/>
 
 <div align="center">
-  <img src="assets/cs2_vprof_1104fps_442p1.png" width="90%" alt="Замер CS2 VProf: 1104.5 Avg FPS и 442.3 P1"/>
+  <img src="assets/cs2_benchmark_dashboard.png" width="95%" alt="Дашборд замера CS2: 1104.5 Avg FPS, 442.3 P1, VProf и ZenTimings"/>
 </div>
 
 <br/>
@@ -247,10 +247,6 @@ crosshair 1; cl_crosshairstyle 4; cl_crosshairdot 1; cl_crosshairsize 2; cl_cros
 ### Сопутствующий стек Vektor010 (Windows, GPU и BIOS)
 - **[Win11 Gaming & Latency Optimizer](https://github.com/Vektor010/windows-11-gaming-optimizer)** — MSI-прерывания PCIe/GPU, `MMCSS Games`, отключение энергосбережения USB/NVMe, очистка служб и `NV-Global-Gaming.nip`.
 - **BIOS / ОЗУ / CPU:** MSI MPG X870E EDGE TI WIFI (`1.A93`, AGESA `1.3.0.1d`), Ryzen 7 9850X3D, 64 GB (`2×32 ГБ`) ADATA DDR5 `6000 MT/s` 1:1 (`MCLK=UCLK=3000`, `FCLK=2100–2167`), `CL28-36-28-40-76 1T`, `Nitro 1/2/0`.
-
-<div align="center">
-  <img src="assets/bios_ram_pbo_timings.png" width="90%" alt="Тайминги ОЗУ и настройки PBO (ZenTimings + Ryzen SDT)"/>
-</div>
 
 <details>
 <summary><b>⚙️ Полные настройки BIOS, напряжения, тайминги DDR5 и тесты стабильности (9850X3D · 64 GB DR)</b></summary>
